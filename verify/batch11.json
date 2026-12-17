@@ -1,0 +1,489 @@
+[
+ {
+  "key": "00000113618-3338c839745d",
+  "merchant_id": "00000113618",
+  "mpn": "ST21MZCX70712",
+  "product_url": "https://avtomoda.com.ua/shtorka-bagazhnika-mazda-cx-7-2007-2012/",
+  "source_url": "https://avtomoda.com.ua/content/images/42/69564093018043_+47240854f6.jpeg",
+  "photo_type": "головне",
+  "source_sha256": "a466d2f3fe09d73a62802673c6ee0f9e7e25ea449ad8d492fa90b788439e0d6e",
+  "approved_sha256": "46d69d62bc807ab0017b2cb0eeff265605d1ad8eb69de379842de179e9972e06",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/42/69564093018043_+47240854f6.jpeg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000113618-3338c839745d.jpg"
+ },
+ {
+  "key": "00000113637-ac611b56f148",
+  "merchant_id": "00000113637",
+  "mpn": "ST21JPCOM1416",
+  "product_url": "https://avtomoda.com.ua/shtorka-bagazhnika-jeep-compass-2014-2016/",
+  "source_url": "https://avtomoda.com.ua/content/images/11/23885124230768_+f7f81cfa78.jpeg",
+  "photo_type": "головне",
+  "source_sha256": "1470dc03738df325a026bae6d326b21b1c01c26885552af3af16652abf1d5b33",
+  "approved_sha256": "cdb568ccc487794aa06319e9347a57fba272576264c4723700c41d48bb4f04ef",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/11/23885124230768_+f7f81cfa78.jpeg",
+   "https://avtomoda.com.ua/content/images/11/shtorka-bagazhnika-jeep-compass-2014-2016-54029897005657_+398cb664e7.jpeg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000113637-ac611b56f148.jpg"
+ },
+ {
+  "key": "00000132157-27797f3d2f2b",
+  "merchant_id": "00000132157",
+  "mpn": "ST21AUDQ716M",
+  "product_url": "https://avtomoda.com.ua/shtorka-bahazhnyka-audi-q7-2015/",
+  "source_url": "https://avtomoda.com.ua/content/images/14/shtorka-bahazhnyka-audi-q7-2015-27859527364406_+10e244bc90.png",
+  "photo_type": "головне",
+  "source_sha256": "4c89475c34d7911448607a5056db11a3c608358d7a0d0f2150535e7bba5d62d3",
+  "approved_sha256": "812e0a379eedd3cd48212663691b4cc8b2d72b858a787a7daed17365a12fbef9",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/14/shtorka-bahazhnyka-audi-q7-2015-27859527364406_+10e244bc90.png",
+   "https://avtomoda.com.ua/content/images/14/shtorka-bahazhnyka-audi-q7-2015-89540561356483_+f3f3306b0e.jpeg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000132157-27797f3d2f2b.jpg"
+ },
+ {
+  "key": "00000133965-1cc5e5013fee",
+  "merchant_id": "00000133965",
+  "mpn": "ST21FDEDG1520",
+  "product_url": "https://avtomoda.com.ua/shtorka-bahazhnyka-ford-edge-2015-usa-asia-ft4z-5845440-ac/",
+  "source_url": "https://avtomoda.com.ua/content/images/47/shtorka-bahazhnyka-ford-edge-2015-usa-asia-ft4z-5845440-ac-18864426356681_+a1a53b38eb.jpg",
+  "photo_type": "головне",
+  "source_sha256": "507671f10b0ed587227fd5dfe9f3e523a10ee55b8845797912bfe068fa46fd1f",
+  "approved_sha256": "d8caf1fbd2827a8d595cea908a015f01994d96005ad762288dbb07ad2bc442e0",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/47/shtorka-bahazhnyka-ford-edge-2015-usa-asia-ft4z-5845440-ac-18864426356681_+a1a53b38eb.jpg",
+   "https://avtomoda.com.ua/content/images/47/shtorka-bahazhnyka-ford-edge-2015-usa-asia-ft4z-5845440-ac-64651084088147_+3ffd34fe64.jpg",
+   "https://avtomoda.com.ua/content/images/47/shtorka-bahazhnyka-ford-edge-2015-usa-asia-ft4z-5845440-ac-64104643724223_+acdcd84934.jpg",
+   "https://avtomoda.com.ua/content/images/47/shtorka-bahazhnyka-ford-edge-2015-usa-asia-ft4z-5845440-ac-66347205007395_+e0867a7537.jpg",
+   "https://avtomoda.com.ua/content/images/47/shtorka-bahazhnyka-ford-edge-2015-usa-asia-ft4z-5845440-ac-41319919421302_+a05b3c68e8.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000133965-1cc5e5013fee.jpg"
+ },
+ {
+  "key": "00000144880-80e708ce1835",
+  "merchant_id": "00000144880",
+  "mpn": "ST21FDKUG1218",
+  "product_url": "https://avtomoda.com.ua/shtorka-bahazhnyka-ford-kuga-2013-2018-evropa/",
+  "source_url": "https://avtomoda.com.ua/content/images/49/shtorka-bahazhnyka-ford-kuga-2013-2018-evropa-22259995272237_+37bdd9588a.jpg",
+  "photo_type": "головне",
+  "source_sha256": "c2775fb8b10f2b791007520b9c0828ca8bb180192293eb2f31ffadaf42a49812",
+  "approved_sha256": "5a4078018261282f499d9454e1cdbe61bde512a0fbcb9fa65a730aa86d39dfde",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/49/shtorka-bahazhnyka-ford-kuga-2013-2018-evropa-22259995272237_+37bdd9588a.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000144880-80e708ce1835.jpg"
+ },
+ {
+  "key": "00000144891-288b4d4edb86",
+  "merchant_id": "00000144891",
+  "mpn": "ST21MIOUT0308",
+  "product_url": "https://avtomoda.com.ua/shtorka-bahazhnyka-mitsubishi-outlander-2001-2008/",
+  "source_url": "https://avtomoda.com.ua/content/images/7/shtorka-bahazhnyka-mitsubishi-outlander-2001-2008-91313380205521_+3569f37dfb.jpg",
+  "photo_type": "головне",
+  "source_sha256": "ff93237b819a9ee41a73a99b8114703ee5a3881ae0ae3130372c6ae4fe3dd5d9",
+  "approved_sha256": "d8c947f8bca113b2b89ece52366ecc261da39797242704b97f720db8c721ea12",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/7/shtorka-bahazhnyka-mitsubishi-outlander-2001-2008-91313380205521_+3569f37dfb.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000144891-288b4d4edb86.jpg"
+ },
+ {
+  "key": "00000154870-92e95f6ba55e",
+  "merchant_id": "00000154870",
+  "mpn": "6018481",
+  "product_url": "https://avtomoda.com.ua/k-b-renault-kadjar-2015-verkhniaia-polka/",
+  "source_url": "https://avtomoda.com.ua/content/images/35/k-b-renault-kadjar-2015-verkhniaia-polka-31896686791188_+8ce312b878.jpg",
+  "photo_type": "головне",
+  "source_sha256": "e4e1247dc48859512b164d5042d4c40ff16b0a7cf5b514a17dd7418196755b1e",
+  "approved_sha256": "27a5c94f7e19807a7fa6bdaabbf99f99d0d2f3626c59c47a149f26877493a5cc",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/35/k-b-renault-kadjar-2015-verkhniaia-polka-31896686791188_+8ce312b878.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154870-92e95f6ba55e.jpg"
+ },
+ {
+  "key": "00000154871-e9230bb9c9fe",
+  "merchant_id": "00000154871",
+  "mpn": "6018511",
+  "product_url": "https://avtomoda.com.ua/k-b-renault-kangoo-ii-2008-2020-5-mists-dlynna-baza/",
+  "source_url": "https://avtomoda.com.ua/content/images/36/k-b-renault-kangoo-ii-2008-2020-5-mists-dlynna-baza-64870593096813_+6b2eef9504.jpg",
+  "photo_type": "головне",
+  "source_sha256": "02543663d761db087d2b5b417e25b9a6e9e9324d1b019ebc3a9fb47aebd9deb7",
+  "approved_sha256": "4c8ec755b964f070f258e28d9546f05f506ccf7415c4d137687119d67e4c50e9",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/36/k-b-renault-kangoo-ii-2008-2020-5-mists-dlynna-baza-64870593096813_+6b2eef9504.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154871-e9230bb9c9fe.jpg"
+ },
+ {
+  "key": "00000154872-7a4aaa426a2e",
+  "merchant_id": "00000154872",
+  "mpn": "6018491",
+  "product_url": "https://avtomoda.com.ua/k-b-renault-kangoo-ii-2008-2020-mercedes-citan-w415-2012-2020/",
+  "source_url": "https://avtomoda.com.ua/content/images/37/k-b-renault-kangoo-ii-2008-2020-mercedes-citan-w415-2012-2020-36187607688976_+e3cdb321b6.jpg",
+  "photo_type": "головне",
+  "source_sha256": "495981d4586f2084118e12bf2e9d87f132bd9b729970e65ee288e3891779c7bc",
+  "approved_sha256": "fbeac4a58b84de1acf8491b471dd1dae98c92a67dda45b41cee063d3fc920c68",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/37/k-b-renault-kangoo-ii-2008-2020-mercedes-citan-w415-2012-2020-36187607688976_+e3cdb321b6.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154872-7a4aaa426a2e.jpg"
+ },
+ {
+  "key": "00000154873-d5e522126210",
+  "merchant_id": "00000154873",
+  "mpn": "6018191",
+  "product_url": "https://avtomoda.com.ua/k-b-renault-logan-iii-2020-dacia-logan-iii-2020-sedan/",
+  "source_url": "https://avtomoda.com.ua/content/images/38/k-b-renault-logan-iii-2020-dacia-logan-iii-2020-sedan-64840312470719_+d6d86af5e4.jpg",
+  "photo_type": "головне",
+  "source_sha256": "5d790a39913f028c79d34159fd063cbabad43aff3abc03919252f87db2795353",
+  "approved_sha256": "6680151cf2de0a69588ed516930264abe157bf5df069f288dc606c2c187d87fb",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/38/k-b-renault-logan-iii-2020-dacia-logan-iii-2020-sedan-64840312470719_+d6d86af5e4.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154873-d5e522126210.jpg"
+ },
+ {
+  "key": "00000154874-a3c6da6f2214",
+  "merchant_id": "00000154874",
+  "mpn": "6018521",
+  "product_url": "https://avtomoda.com.ua/k-b-renault-scenic-iv-2016-verkhniaia-polka/",
+  "source_url": "https://avtomoda.com.ua/content/images/39/k-b-renault-scenic-iv-2016-verkhniaia-polka-93714027645065_+de30821100.jpg",
+  "photo_type": "головне",
+  "source_sha256": "db6cf74591c019d5b3d909e53fbcca6f8102ea6db5db4aeb0d7da818bc4295b9",
+  "approved_sha256": "94a29b45e5117de5c35d83e552ba812698697f1d20f27200fff579194a046e92",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/39/k-b-renault-scenic-iv-2016-verkhniaia-polka-93714027645065_+de30821100.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154874-a3c6da6f2214.jpg"
+ },
+ {
+  "key": "00000154877-c45bfb3881b4",
+  "merchant_id": "00000154877",
+  "mpn": "6048041",
+  "product_url": "https://avtomoda.com.ua/k-b-seat-leon-iii-5f-2012-2020-universal-nyzhniaia-polka/",
+  "source_url": "https://avtomoda.com.ua/content/images/42/k-b-seat-leon-iii-5f-2012-2020-universal-nyzhniaia-polka-79062080335802_+5f6a6ef861.jpg",
+  "photo_type": "головне",
+  "source_sha256": "adec0901c005952a6c973e26ed5ffd772865025c002c7498196181a614ffc67e",
+  "approved_sha256": "555e3a92d39c5353baad2e0246eac4fd6a9a0c080d1736d3987e77169271fc64",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/42/k-b-seat-leon-iii-5f-2012-2020-universal-nyzhniaia-polka-79062080335802_+5f6a6ef861.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154877-c45bfb3881b4.jpg"
+ },
+ {
+  "key": "00000154878-37b3e4e2580b",
+  "merchant_id": "00000154878",
+  "mpn": "6020311",
+  "product_url": "https://avtomoda.com.ua/k-b-skoda-enyaq-iv-2021/",
+  "source_url": "https://avtomoda.com.ua/content/images/43/k-b-skoda-enyaq-iv-2021-37571708731248_+2e0c1181f9.jpg",
+  "photo_type": "головне",
+  "source_sha256": "68151379dd337cf56f5d37db9b492761c1c0a6162b616eab9d70cddf729fda77",
+  "approved_sha256": "d7dfb70094c61609fbd4472ce0b0d120f09e5135671f927130af8158d965b027",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/43/k-b-skoda-enyaq-iv-2021-37571708731248_+2e0c1181f9.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154878-37b3e4e2580b.jpg"
+ },
+ {
+  "key": "00000154879-d324ce18f6ee",
+  "merchant_id": "00000154879",
+  "mpn": "6020321",
+  "product_url": "https://avtomoda.com.ua/k-b-skoda-rapid-2012-2019-seat-toledo-iv-2012-2019-universal-nyzhnia-polka/",
+  "source_url": "https://avtomoda.com.ua/content/images/44/k-b-skoda-rapid-2012-2019-seat-toledo-iv-2012-2019-universal-nyzhnia-polka-13534213355085_+681d387f5b.jpg",
+  "photo_type": "головне",
+  "source_sha256": "4183d55d0cc98aa5e96cda3839ff40d290a4257f6e89029cf90e0bd34a6dd11e",
+  "approved_sha256": "90347004cb66be957f5e9cc26f37a1905e216d36619f499a7a9ecdfd670257c6",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/44/k-b-skoda-rapid-2012-2019-seat-toledo-iv-2012-2019-universal-nyzhnia-polka-13534213355085_+681d387f5b.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154879-d324ce18f6ee.jpg"
+ },
+ {
+  "key": "00000154880-ed29d98b1f33",
+  "merchant_id": "00000154880",
+  "mpn": "6029051",
+  "product_url": "https://avtomoda.com.ua/k-b-subaru-outback-bm-2009-2014-z-sabom/",
+  "source_url": "https://avtomoda.com.ua/content/images/45/k-b-subaru-outback-bm-2009-2014-z-sabom-35477077860964_+eb1818e261.jpg",
+  "photo_type": "головне",
+  "source_sha256": "02f19456ff075e0c7be924988f5d63f6e71b70e4720318eb617c0baf9f2fefa5",
+  "approved_sha256": "291b097c4c6cc853ca21c4848707199a241c9cb6f5d506acb33a5689f70f2561",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/45/k-b-subaru-outback-bm-2009-2014-z-sabom-35477077860964_+eb1818e261.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154880-ed29d98b1f33.jpg"
+ },
+ {
+  "key": "00000154883-a7a4c44fa8fa",
+  "merchant_id": "00000154883",
+  "mpn": "6022471",
+  "product_url": "https://avtomoda.com.ua/k-b-toyota-highlander-xu70-2019-5-z-7-mists-z-sabom-1/",
+  "source_url": "https://avtomoda.com.ua/content/images/48/k-b-toyota-highlander-xu70-2019-5-z-7-mists-z-sabom-1-32103499152852_+fc2c9cf283.jpg",
+  "photo_type": "головне",
+  "source_sha256": "b37a28a893f278131357a07e64a799cd2fe6e912882b7f88fcc08d1e4ae9412b",
+  "approved_sha256": "d2cac7e448078185aa6fc71453b82190c6d27e6602645ac7516c0a8dc20ce5df",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/48/k-b-toyota-highlander-xu70-2019-5-z-7-mists-z-sabom-1-32103499152852_+fc2c9cf283.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154883-a7a4c44fa8fa.jpg"
+ },
+ {
+  "key": "00000154884-6d976b8af919",
+  "merchant_id": "00000154884",
+  "mpn": "6022461",
+  "product_url": "https://avtomoda.com.ua/k-b-toyota-land-cruiser-100-1998-2007-lexus-lx470-uzj100-1998-2007-5-z-7-mists/",
+  "source_url": "https://avtomoda.com.ua/content/images/49/k-b-toyota-land-cruiser-100-1998-2007-lexus-lx470-uzj100-1998-2007-5-z-7-mists-34767685720602_+4f30b7b6c9.jpg",
+  "photo_type": "головне",
+  "source_sha256": "ba4a8068b949ab94a3baeaf6afc3f3feb00d635950511849fe00b37ed13b0102",
+  "approved_sha256": "06976b2d3688e8e565c71d182f7e2bb5f5512171815006ab6198ffd4c375d389",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/49/k-b-toyota-land-cruiser-100-1998-2007-lexus-lx470-uzj100-1998-2007-5-z-7-mists-34767685720602_+4f30b7b6c9.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154884-6d976b8af919.jpg"
+ },
+ {
+  "key": "00000154885-f48c4ba4dbca",
+  "merchant_id": "00000154885",
+  "mpn": "6022451",
+  "product_url": "https://avtomoda.com.ua/k-b-toyota-prius-v-2011-2015-universal/",
+  "source_url": "https://avtomoda.com.ua/content/images/50/k-b-toyota-prius-v-2011-2015-universal-96865742845686_+b72b385bbf.jpg",
+  "photo_type": "головне",
+  "source_sha256": "1459b545cad88ce4f931bcf9f5935fb0b8103fe22b3fa4ef08ed05b2adfd0574",
+  "approved_sha256": "af76f0398fd9a34ed20b83b25b45620cbc904692b62dfa4ab0ffc7b76aa0fc6f",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/50/k-b-toyota-prius-v-2011-2015-universal-96865742845686_+b72b385bbf.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154885-f48c4ba4dbca.jpg"
+ },
+ {
+  "key": "00000154886-742574247322",
+  "merchant_id": "00000154886",
+  "mpn": "6024581",
+  "product_url": "https://avtomoda.com.ua/k-b-volkswagen-arteon-2017-liftbek/",
+  "source_url": "https://avtomoda.com.ua/content/images/1/k-b-volkswagen-arteon-2017-liftbek-34437035260920_+0bb1ccd679.jpg",
+  "photo_type": "головне",
+  "source_sha256": "67a9b16fc76b805b86f4eea07061d464f7b377a22b5d7c0ccbe8a9be1d79d87b",
+  "approved_sha256": "611d11375a0291cc271d7b44b3597baf90596a922f37c0f7d95889a05069fcc5",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/1/k-b-volkswagen-arteon-2017-liftbek-34437035260920_+0bb1ccd679.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154886-742574247322.jpg"
+ },
+ {
+  "key": "00000154887-25300f9cf7ce",
+  "merchant_id": "00000154887",
+  "mpn": "6024521",
+  "product_url": "https://avtomoda.com.ua/k-b-volkswagen-caddy-iii-2k-2003-2020-5-z-7-mists-dlynna-baza/",
+  "source_url": "https://avtomoda.com.ua/content/images/2/k-b-volkswagen-caddy-iii-2k-2003-2020-5-z-7-mists-dlynna-baza-95867475183404_+b75d1d41f2.jpg",
+  "photo_type": "головне",
+  "source_sha256": "14c0957fd86da57e20b4668d36ace5ab1caa9973410755f02423922cf7985215",
+  "approved_sha256": "847c3f8a78748f681c6330b7ae92c7cbd81c9a9815cb63048a81f39077166315",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/2/k-b-volkswagen-caddy-iii-2k-2003-2020-5-z-7-mists-dlynna-baza-95867475183404_+b75d1d41f2.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154887-25300f9cf7ce.jpg"
+ },
+ {
+  "key": "00000154888-e4c0d3f73b06",
+  "merchant_id": "00000154888",
+  "mpn": "6024561",
+  "product_url": "https://avtomoda.com.ua/k-b-volkswagen-golf-viii-2020-universal-verkhniaia-polka/",
+  "source_url": "https://avtomoda.com.ua/content/images/3/k-b-volkswagen-golf-viii-2020-universal-verkhniaia-polka-74997729109544_+4ede1967e6.jpg",
+  "photo_type": "головне",
+  "source_sha256": "ae36a5433104c8c7bb27c04fd6c11e8168f45e8215c8da972be0a35814f8c820",
+  "approved_sha256": "9b2ceef4bb46b41a8972d2bf6972b6e710b045308378e8e05222f491ec1933ec",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/3/k-b-volkswagen-golf-viii-2020-universal-verkhniaia-polka-74997729109544_+4ede1967e6.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154888-e4c0d3f73b06.jpg"
+ },
+ {
+  "key": "00000154889-a7c1a8b6d8f3",
+  "merchant_id": "00000154889",
+  "mpn": "6024551",
+  "product_url": "https://avtomoda.com.ua/k-b-volkswagen-golf-viii-2020-universal-nyzhniaia-polka/",
+  "source_url": "https://avtomoda.com.ua/content/images/4/k-b-volkswagen-golf-viii-2020-universal-nyzhniaia-polka-74823733775221_+5eaec62774.jpg",
+  "photo_type": "головне",
+  "source_sha256": "a419debe93af8afcc72ff67c0175efdf6dbabbd83d445f8dec023f658904bffd",
+  "approved_sha256": "26c6ee8b44d65667ce533fe6f4dc2a0004bf58d0844a2b5bbe96a07afc2ddb49",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/4/k-b-volkswagen-golf-viii-2020-universal-nyzhniaia-polka-74823733775221_+5eaec62774.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154889-a7c1a8b6d8f3.jpg"
+ },
+ {
+  "key": "00000154890-7406067937d2",
+  "merchant_id": "00000154890",
+  "mpn": "6024491",
+  "product_url": "https://avtomoda.com.ua/k-b-volkswagen-id.3-2020-cupra-born-2021-bez-vukh-verkhnia-polka/",
+  "source_url": "https://avtomoda.com.ua/content/images/5/k-b-volkswagen-id.3-2020-cupra-born-2021-bez-vukh-verkhnia-polka-27320256426410_+967b209943.jpg",
+  "photo_type": "головне",
+  "source_sha256": "c7e424a968fb7721fc409b155904bd4b43657dcb992cbaa1b35b744ee93ce9a1",
+  "approved_sha256": "6a1f79a01af1f9bfbf1ab074ea05b7eace0e3da988087f6e21fa718a5ce34376",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/5/k-b-volkswagen-id.3-2020-cupra-born-2021-bez-vukh-verkhnia-polka-27320256426410_+967b209943.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154890-7406067937d2.jpg"
+ },
+ {
+  "key": "00000154891-111b75b5c499",
+  "merchant_id": "00000154891",
+  "mpn": "6024511",
+  "product_url": "https://avtomoda.com.ua/k-b-volkswagen-id.3-2020-cupra-born-2021-bez-vukh-nyzhnia-polka/",
+  "source_url": "https://avtomoda.com.ua/content/images/6/k-b-volkswagen-id.3-2020-cupra-born-2021-bez-vukh-nyzhnia-polka-19548987042039_+e70ba1fdda.jpg",
+  "photo_type": "головне",
+  "source_sha256": "fa7d14a0b4abd98d28885247be914156b674d672688cb6721d42c30ed5d196e1",
+  "approved_sha256": "aa931d9b620ec40c452a5512cb469c6f62bb3b4723e84afe1649f1aef189f9b1",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/6/k-b-volkswagen-id.3-2020-cupra-born-2021-bez-vukh-nyzhnia-polka-19548987042039_+e70ba1fdda.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154891-111b75b5c499.jpg"
+ },
+ {
+  "key": "00000154892-20b95c8a0386",
+  "merchant_id": "00000154892",
+  "mpn": "6024541",
+  "product_url": "https://avtomoda.com.ua/k-b-volkswagen-id.7-2023/",
+  "source_url": "https://avtomoda.com.ua/content/images/7/k-b-volkswagen-id.7-2023-54524634576256_+473b926101.jpg",
+  "photo_type": "головне",
+  "source_sha256": "9fdde3f401f81b296646de1fbcd4050f3d366d740ebfa579246e49b2a5e7714f",
+  "approved_sha256": "9bdd68b54067c1f47b0141b24bfcb2d43c22a46ddcde4007b455ca0d39214f4d",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/7/k-b-volkswagen-id.7-2023-54524634576256_+473b926101.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154892-20b95c8a0386.jpg"
+ },
+ {
+  "key": "00000154893-c4a963a134f2",
+  "merchant_id": "00000154893",
+  "mpn": "6024571",
+  "product_url": "https://avtomoda.com.ua/k-b-volkswagen-polo-9n-2001-2009/",
+  "source_url": "https://avtomoda.com.ua/content/images/8/k-b-volkswagen-polo-9n-2001-2009-97356931557081_+46c94365a3.jpg",
+  "photo_type": "головне",
+  "source_sha256": "ac45151bcc1a5f914fcfd8ff2ac76742afc5de7d3aeeeb44d579936f94f07a84",
+  "approved_sha256": "edd5c0587ee86458b5fc6f581b1d4ed7025605d39fb98dbcceb36bcf4d486b56",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/8/k-b-volkswagen-polo-9n-2001-2009-97356931557081_+46c94365a3.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154893-c4a963a134f2.jpg"
+ },
+ {
+  "key": "00000154894-6757c0aac090",
+  "merchant_id": "00000154894",
+  "mpn": "6024531",
+  "product_url": "https://avtomoda.com.ua/k-b-volkswagen-tiguan-ii-allspace-2016-eur-5-z-7-mists/",
+  "source_url": "https://avtomoda.com.ua/content/images/9/k-b-volkswagen-tiguan-ii-allspace-2016-eur-5-z-7-mists-16713187741391_+4212d721c3.jpg",
+  "photo_type": "головне",
+  "source_sha256": "26db50dd3f7a39017880c9fc95130a8be943cc47abfac1837ab5f18c397aea10",
+  "approved_sha256": "9dba7d84749fca3fac931a91e585d2a56da4fa871bdd77d6e06202b18eea7c1b",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/9/k-b-volkswagen-tiguan-ii-allspace-2016-eur-5-z-7-mists-16713187741391_+4212d721c3.jpg",
+   "https://avtomoda.com.ua/content/images/9/k-b-volkswagen-tiguan-ii-allspace-2016-eur-5-z-7-mists-43289874621051_+20a9e2e73d.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154894-6757c0aac090.jpg"
+ },
+ {
+  "key": "00000154895-5abcf5eb216b",
+  "merchant_id": "00000154895",
+  "mpn": "6024471",
+  "product_url": "https://avtomoda.com.ua/k-b-volkswagen-tiguan-ii-allspace-usa-2016-5-z-7-mists/",
+  "source_url": "https://avtomoda.com.ua/content/images/10/k-b-volkswagen-tiguan-ii-allspace-usa-2016-5-z-7-mists-16464265958970_+d4a00957cd.jpg",
+  "photo_type": "головне",
+  "source_sha256": "1d1320ce5520359e39a007afd8c1125c3490c74b2e0733fee11a45eb4afe9077",
+  "approved_sha256": "ca11cca2c2c5e999b58ffaf30fd53129351826af9c911e64c197d56b83568696",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/10/k-b-volkswagen-tiguan-ii-allspace-usa-2016-5-z-7-mists-16464265958970_+d4a00957cd.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154895-5abcf5eb216b.jpg"
+ },
+ {
+  "key": "00000154896-8e275f307368",
+  "merchant_id": "00000154896",
+  "mpn": "6037151",
+  "product_url": "https://avtomoda.com.ua/k-b-volvo-c30-2006-2012/",
+  "source_url": "https://avtomoda.com.ua/content/images/11/k-b-volvo-c30-2006-2012-86543000241827_+27a08a680b.jpg",
+  "photo_type": "головне",
+  "source_sha256": "4b35845b6196f7723e3f0745927b9482a8a90f613f49ea5fdbc17a3e2a254c10",
+  "approved_sha256": "287f4d704f3b5f102c4c448b27e903b02b91f88a27f2217db154ec69e9b4384e",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/11/k-b-volvo-c30-2006-2012-86543000241827_+27a08a680b.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154896-8e275f307368.jpg"
+ },
+ {
+  "key": "00000154897-aa45d17e5073",
+  "merchant_id": "00000154897",
+  "mpn": "6037141",
+  "product_url": "https://avtomoda.com.ua/k-b-volvo-ex30-2023-verkhniaia-polka/",
+  "source_url": "https://avtomoda.com.ua/content/images/12/k-b-volvo-ex30-2023-verkhniaia-polka-89993119362608_+60aa1cbddc.jpg",
+  "photo_type": "головне",
+  "source_sha256": "e1b4b32211cf0636d5c286050999495baecaf5225818f9af33361c705a9fe2fb",
+  "approved_sha256": "3c02f7ed518346d2d8c16b26219cb4265b3f8a20166fbc21d01a0c1121af2709",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/12/k-b-volvo-ex30-2023-verkhniaia-polka-89993119362608_+60aa1cbddc.jpg"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000154897-aa45d17e5073.jpg"
+ },
+ {
+  "key": "00000162574-a0f2858478bd",
+  "merchant_id": "00000162574",
+  "mpn": "ST21JEEPGCHE0510",
+  "product_url": "https://avtomoda.com.ua/shtorka-bahazhnyka-jeep-grand-cherokee-2005-2010/",
+  "source_url": "https://avtomoda.com.ua/content/images/37/shtorka-bahazhnyka-jeep-grand-cherokee-2005-2010-32096596366692_+0343d42d12.png",
+  "photo_type": "головне",
+  "source_sha256": "8b8add463f980f2044f911bc6f03ea01bd6468e394460eee6ffe2dfb739fdc00",
+  "approved_sha256": "7ad3d64dd5d0d4d0612bd2427312ce34b4dd2c5471be8ddfcbe3e7e20ed441f6",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/37/shtorka-bahazhnyka-jeep-grand-cherokee-2005-2010-32096596366692_+0343d42d12.png"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000162574-a0f2858478bd.jpg"
+ },
+ {
+  "key": "00000165713-841c9f0f4854",
+  "merchant_id": "00000165713",
+  "mpn": "ST21MRDGL16612",
+  "product_url": "https://avtomoda.com.ua/shtorka-bahazhnyka-mercedes-gl-gls-x166-12-19-a1668100501/",
+  "source_url": "https://avtomoda.com.ua/content/images/9/shtorka-bahazhnyka-mercedes-gl-gls-x166-12-19-a1668100501-43061241956458_+eaf6aebc12.png",
+  "photo_type": "головне",
+  "source_sha256": "2b00423c8919ab805346cea0fed52a8ac74a2573c03fd0c629ec40df9a78713c",
+  "approved_sha256": "da9d546393a5e946bb947857b3664f03cda6ce24f6815e34928582495d7213db",
+  "old_gallery": [
+   "https://avtomoda.com.ua/content/images/9/shtorka-bahazhnyka-mercedes-gl-gls-x166-12-19-a1668100501-43061241956458_+eaf6aebc12.png"
+  ],
+  "index": 0,
+  "raw": "https://raw.githubusercontent.com/hexisfit/avtomoda-foto/claude/project-thread-a2gbxa/photos/00000165713-841c9f0f4854.jpg"
+ }
+]
