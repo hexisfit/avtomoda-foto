@@ -1,0 +1,610 @@
+[
+{
+"key": "00000008205-4b2343dadf9a",
+"merchant_id": "00000008205",
+"mpn": "7577060010",
+"product_url": "https://avtomoda.com.ua/moldynh-kapota-toyota-prado-150-09-13/",
+"source_url": "https://avtomoda.com.ua/content/images/3/moldynh-kapota-toyota-prado-150-09-13-73373438777882_+0040734543.png",
+"approved_sha256": "39ddbaf95ad017dd2ba76b5bbb6b0d3b291959d9059e800bcc51606112fabf26"
+},
+{
+"key": "00000078041-0871c8f1b8b2",
+"merchant_id": "00000078041",
+"mpn": "3Q0825236C",
+"product_url": "https://avtomoda.com.ua/zakhyst-dvyhuna-ta-dnyshcha/75306/",
+"source_url": "https://avtomoda.com.ua/content/images/7/74868338279917_+c3ca8f51b7.png",
+"approved_sha256": "a88490886fefffae3e5012324e1f8723066007c6f6acc3cb7a968e26cf1d61b6"
+},
+{
+"key": "00000086434-969b47b72e9b",
+"merchant_id": "00000086434",
+"mpn": "2K0945087G",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/74516/",
+"source_url": "https://avtomoda.com.ua/content/images/17/50415448789958_+3994d877e9.jpeg",
+"approved_sha256": "89bc917321a077dbc873e9d16721144364607cabb574f555c1c614bae6647d63"
+},
+{
+"key": "00000086587-9017eb2708f9",
+"merchant_id": "00000086587",
+"mpn": "442-1304R-LD-UE",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/74872/",
+"source_url": "https://avtomoda.com.ua/content/images/23/55492010331014_+6e2ec5fe85.jpeg",
+"approved_sha256": "9ff3be4a472bad0fc8a05fe2134ea2ce40c9327e76027a8b9ef1ebb8a6793677"
+},
+{
+"key": "00000090935-6ad9f1238228",
+"merchant_id": "00000090935",
+"mpn": "5E9945105",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/73614/",
+"source_url": "https://avtomoda.com.ua/content/images/15/64569246435609_+bd53a180e8.jpg",
+"approved_sha256": "76f32a80a5ad6c9cb35dd46645745ffe90daf9c3e3732986fba520078fd05f77"
+},
+{
+"key": "00000090936-930d42f830ce",
+"merchant_id": "00000090936",
+"mpn": "5E9945106",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/73615/",
+"source_url": "https://avtomoda.com.ua/content/images/16/70955719218299_+5bce4ab385.jpeg",
+"approved_sha256": "e16db8b6c7e9b24660e0fd81fd3a2d969ff299e2e0ea9deeb6d730257cc9cfaf"
+},
+{
+"key": "00000090943-c50ee4ff17bf",
+"merchant_id": "00000090943",
+"mpn": "8355A039",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/73617/",
+"source_url": "https://avtomoda.com.ua/content/images/18/13918272089831_+0ef746e7c0.jpeg",
+"approved_sha256": "037caac86e4e077990b71d4b16a692b2f47c8eef660994c6f26b0870af2a76b5"
+},
+{
+"key": "00000091012-73f9691187e6",
+"merchant_id": "00000091012",
+"mpn": "99451787302",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/73621/",
+"source_url": "https://avtomoda.com.ua/content/images/22/26288556945872_+599c4be057.jpeg",
+"approved_sha256": "5bc039e63a65c7832c6dad2316749f73e84a5fbf864f5f78f3ed797503c672c5"
+},
+{
+"key": "00000091014-9188e4449e41",
+"merchant_id": "00000091014",
+"mpn": "99451786402",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/73622/",
+"source_url": "https://avtomoda.com.ua/content/images/23/11488624631311_+d8ffaee1db.jpeg",
+"approved_sha256": "9a9c16d54fcf9ee15cc2fcac60ff3805ae8644d1b2727340764438a375dcca42"
+},
+{
+"key": "00000091634-b04a8bee533b",
+"merchant_id": "00000091634",
+"mpn": "5C6945105",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/73626/",
+"source_url": "https://avtomoda.com.ua/content/images/27/18536205094302_+69dad65f50.jpeg",
+"approved_sha256": "b60461c57375e43789d39560c7fbc90e54f3b877abb766f1ef84b42af5535fdc"
+},
+{
+"key": "00000093498-7e2825d5a559",
+"merchant_id": "00000093498",
+"mpn": "7L6945105A",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/73645/",
+"source_url": "https://avtomoda.com.ua/content/images/46/27415713321189_+7731e8d1cf.jpeg",
+"approved_sha256": "ad3a4e51d9d91b6f9e2e2dfe4b42b782f963fc240bb3a5b3c39da1f15b5a473d"
+},
+{
+"key": "00000093500-571c93ef6fa1",
+"merchant_id": "00000093500",
+"mpn": "7L6945106A",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/73650/",
+"source_url": "https://avtomoda.com.ua/content/images/1/12157726039484_+adef2af180.jpeg",
+"approved_sha256": "369124a42e6b549165cc8f420af990676e9cef725b13e43f11ecf868373f10f3"
+},
+{
+"key": "00000093697-4f617c7b2518",
+"merchant_id": "00000093697",
+"mpn": "11-12660-01-2",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/73636/",
+"source_url": "https://avtomoda.com.ua/content/images/37/69762836752268_+cb9bf46118.png",
+"approved_sha256": "956925cd3d0b804ff7f5fc534684d0f58ba01b0abba433398cfc50f4522c9d73"
+},
+{
+"key": "00000094812-57c98f69d519",
+"merchant_id": "00000094812",
+"mpn": "81561-60C30",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/73658/",
+"source_url": "https://avtomoda.com.ua/content/images/9/38933182767544_+b068878f2f.jpeg",
+"approved_sha256": "4d26f08ada3e1d4a64551889786e5c50baba6cf15b8036d29e9c04e969ba0816"
+},
+{
+"key": "00000095011-814dda4d3bff",
+"merchant_id": "00000095011",
+"mpn": "3D0943021A",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/77170/",
+"source_url": "https://avtomoda.com.ua/content/images/21/46171557433423_+32bf39f639.jpeg",
+"approved_sha256": "048bd13f2d7e1004c30d9e29dbb3e3ad87c2ed1987927d497d593e92beedc444"
+},
+{
+"key": "00000095610-c9268c9bf26c",
+"merchant_id": "00000095610",
+"mpn": "17A805567",
+"product_url": "https://avtomoda.com.ua/kreplenye-zamka-kapota-volkswagen-jetta-vii-18-/98381/",
+"source_url": "https://avtomoda.com.ua/content/images/32/70274778189619_+92eae8f092.jpeg",
+"approved_sha256": "e28bd83f17532f0f0c5514e2cd6be038382c33e9368e050375a0b267b81b32a6"
+},
+{
+"key": "00000097883-a3eb72ace758",
+"merchant_id": "00000097883",
+"mpn": "26565JJ90A",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/73702/",
+"source_url": "https://avtomoda.com.ua/content/images/3/76307273536778_+4628924043.jpeg",
+"approved_sha256": "4f7eb04132997cfcc84fb3cec0d8e60d8cf1041836e0c852ea6ffb0132f77478"
+},
+{
+"key": "00000101743-60a7669c89e3",
+"merchant_id": "00000101743",
+"mpn": "11-12383-01-2",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/73751/",
+"source_url": "https://avtomoda.com.ua/content/images/2/33386435441375_+8dd1719bc0.jpeg",
+"approved_sha256": "7c20022c6448ee29bda5c3302a325e279903c9915925d6749185844d056fdb5e"
+},
+{
+"key": "00000102449-96276cc496f0",
+"merchant_id": "00000102449",
+"mpn": "18FDL01222525",
+"product_url": "https://avtomoda.com.ua/kapoty-ta-komplektuiuchi/69303/",
+"source_url": "https://avtomoda.com.ua/content/images/4/47672659259882_+06a566db7f.jpeg",
+"approved_sha256": "dccaeb5ed9874357dc062174a074bac0cdb8b4dbebaedb70e36312ffd2116a90"
+},
+{
+"key": "00000102499-aea50004c503",
+"merchant_id": "00000102499",
+"mpn": "182817311",
+"product_url": "https://avtomoda.com.ua/krylo-ford-kuga-2013-2016-perednee-levoe/",
+"source_url": "https://avtomoda.com.ua/content/images/11/80129664775114_+1c09b36f0a.png",
+"approved_sha256": "c2cad1c0bcd331557a78ebf6b38005160595f050d18cda4012f9a3095d94b589"
+},
+{
+"key": "00000102782-ea659057c951",
+"merchant_id": "00000102782",
+"mpn": "184036220",
+"product_url": "https://avtomoda.com.ua/zakhyst-dvyhuna-ta-dnyshcha/75263/",
+"source_url": "https://avtomoda.com.ua/content/images/14/35175422541313_+e6d4f856c5.jpeg",
+"approved_sha256": "256860d578854f33c107d593032998221e2b3c206e67716993d3fbd66480aa8e"
+},
+{
+"key": "00000102813-1c85a1d4be2f",
+"merchant_id": "00000102813",
+"mpn": "183526224",
+"product_url": "https://avtomoda.com.ua/zakhyst-dvyhuna-ta-dnyshcha/75203/",
+"source_url": "https://avtomoda.com.ua/content/images/4/51942091531363_+d1697171ec.jpeg",
+"approved_sha256": "89760edfc61d2f0747a8e1d306f76990f3b9064df6a35469872efe4cb67e4fed"
+},
+{
+"key": "00000102894-c9ae17fd7f52",
+"merchant_id": "00000102894",
+"mpn": "187445220",
+"product_url": "https://avtomoda.com.ua/zakhyst-dvyhuna-ta-dnyshcha/75227/",
+"source_url": "https://avtomoda.com.ua/content/images/28/89261994951289_+562aead115.jpeg",
+"approved_sha256": "74a4d15033fa5ea27492ecb42af87851e1be72e5f7c69e6c108ea26c84472012"
+},
+{
+"key": "00000106120-309441a29740",
+"merchant_id": "00000106120",
+"mpn": "51441-33140",
+"product_url": "https://avtomoda.com.ua/zakhyst-dvyhuna-ta-dnyshcha/75290/",
+"source_url": "https://avtomoda.com.ua/content/images/41/53261293531403_+1b4395e7bf.jpeg",
+"approved_sha256": "5764e379272a1b042af13d2b5ad70769995b8aaba2e1562bfe9e642641ebc407"
+},
+{
+"key": "00000106203-89646f1708ff",
+"merchant_id": "00000106203",
+"mpn": "186728311",
+"product_url": "https://avtomoda.com.ua/krylo-subaru-forester-2013-2018-perednee-levoe-bez.-otv./",
+"source_url": "https://avtomoda.com.ua/content/images/49/96068132568731_+6a7304d928.jpeg",
+"approved_sha256": "ebcfa3a554b2ce95c1361a7f184c4f9d13f38081d4066b67fcde965acd99e7f0"
+},
+{
+"key": "00000109902-c29f411314ca",
+"merchant_id": "00000109902",
+"mpn": "924061R000",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/73772/",
+"source_url": "https://avtomoda.com.ua/content/images/23/81062612163895_+bc0391c438.jpeg",
+"approved_sha256": "95212bcf3f3c539292837e1aaf6f0e1ee6c6dad35a8d72884d751fcd4731ce81"
+},
+{
+"key": "00000110724-a935bca50e62",
+"merchant_id": "00000110724",
+"mpn": "99451787402",
+"product_url": "https://avtomoda.com.ua/zadnie-fonari/73776/",
+"source_url": "https://avtomoda.com.ua/content/images/27/57013978743555_+5fa913440c.png",
+"approved_sha256": "96ee582221baf710e111e76eabcb15f7d783400daeb17918836fafcad02ae0c5"
+},
+{
+"key": "00000118089-f9d564cadd2b",
+"merchant_id": "00000118089",
+"mpn": "5Q0825272A",
+"product_url": "https://avtomoda.com.ua/zashchyta-dnyshcha-audi-a3-13-volkswagen-golf-7-13-skoda-octavia-a7-13-malaia-pravaia/",
+"source_url": "https://avtomoda.com.ua/content/images/42/87042037927518_+77b2897432.jpeg",
+"approved_sha256": "5d843e7f384d344f8a67be15ef27e94a8d8292d892bc53d3e4f184e1ec588dd4"
+},
+{
+"key": "00000118894-dced957a99af",
+"merchant_id": "00000118894",
+"mpn": "51757213671",
+"product_url": "https://avtomoda.com.ua/zashchyta-dnyshcha-bmw-x3-f25-x4-f26-11-18-peredniaia-levaia/",
+"source_url": "https://avtomoda.com.ua/content/images/40/80426353459745_+5346e76a24.jpeg",
+"approved_sha256": "ec79fde895751287e54a6a32e02dcb0cdaf8d2f5793dfb6e5ec7eaa3510bca6b"
+},
+{
+"key": "00000125400-af639a22ae76",
+"merchant_id": "00000125400",
+"mpn": "181218286",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-audi-q3-11-18-pravaia/",
+"source_url": "https://avtomoda.com.ua/content/images/30/31021602622297_+13c3981ea9.jpeg",
+"approved_sha256": "5bbd47d678c3ec2c69ee4a5ed5da4ca1d9cf92f637287643f424578ef6ac0293"
+},
+{
+"key": "00000125422-b7a8201065c5",
+"merchant_id": "00000125422",
+"mpn": "181719286",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-chevrolet-malibu-16-19-pravaia/",
+"source_url": "https://avtomoda.com.ua/content/images/1/26738980775741_+989c52898f.jpeg",
+"approved_sha256": "b0b43adfdbd3f8de790729409e62c5c90a2b69dbd6bd1a6cf95dccdb087e21a7"
+},
+{
+"key": "00000125426-9f0ebb1c5a9d",
+"merchant_id": "00000125426",
+"mpn": "185700286",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-chevrolet-spark-ravon-r2-10-15-m300-pravaia/",
+"source_url": "https://avtomoda.com.ua/content/images/5/43899685812915_+61ef101a05.jpeg",
+"approved_sha256": "dd8a2829c3a4d05beb233f6c283a959c1d3f366cd1387fd0c55730c09d4dfc70"
+},
+{
+"key": "00000125427-106474ce5f3e",
+"merchant_id": "00000125427",
+"mpn": "181721285",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-chevrolet-volt-16-19-levaia/",
+"source_url": "https://avtomoda.com.ua/content/images/33/petlia-kapota-chevrolet-volt-16-19-levaia-73225203637277_+182ce5a9bc.png",
+"approved_sha256": "365a91f58cb86effa8d4f0e8b53aa0d46d5d355e5ab127e87df37fb072e45d58"
+},
+{
+"key": "00000125431-d2bafb7141e1",
+"merchant_id": "00000125431",
+"mpn": "183809285",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-dodge-durango-jeep-grand-cherokee-11-20-levaia-verkhniaia-chast/",
+"source_url": "https://avtomoda.com.ua/content/images/9/59221209575593_+32c4d6e0d7.jpeg",
+"approved_sha256": "c8451dd667ffd2c422d1b4e79d660f2551f9f074d45c8e6d6b985437e1261659"
+},
+{
+"key": "00000125433-c75228c80e5d",
+"merchant_id": "00000125433",
+"mpn": "183809286",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-dodge-durango-jeep-grand-cherokee-11-20-pravaia-verkhniaia-chast/105833/",
+"source_url": "https://avtomoda.com.ua/content/images/34/petlia-kapota-dodge-durango-jeep-grand-cherokee-11-20-pravaia-verkhniaia-chast105833-15893784251118_+83142b38d7.png",
+"approved_sha256": "b5703ce2c95d47927c8aacce18c5022e06f0b58ce3cd27131a9562499d97786c"
+},
+{
+"key": "00000125440-23c7c2337402",
+"merchant_id": "00000125440",
+"mpn": "182815285",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-ford-c-max-hybrid-13-17-usa-levaia/",
+"source_url": "https://avtomoda.com.ua/content/images/17/53492191504167_+f060c4c232.jpeg",
+"approved_sha256": "7993a09aed4cc96a9262e989a7ab1956e56a010f285e39f57b348ad32539a9b1"
+},
+{
+"key": "00000125451-e76306a270fb",
+"merchant_id": "00000125451",
+"mpn": "182810452",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-ford-fiesta-09-13-pravaia/",
+"source_url": "https://avtomoda.com.ua/content/images/35/petlia-kapota-ford-fiesta-09-13-pravaia-50193599888620_+66a4985b40.png",
+"approved_sha256": "62508c4fcecbbf3b294a1f614ae145decb09e634b0a7454268c8e4cc55f5d5e7"
+},
+{
+"key": "00000125462-401a8d3f1afa",
+"merchant_id": "00000125462",
+"mpn": "182828285",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-ford-mustang-14-17-levaia/",
+"source_url": "https://avtomoda.com.ua/content/images/33/67766861182092_+b365d5effb.jpeg",
+"approved_sha256": "65b355649731067c7ddf3072668904c108c3bffa3148566e3833dae41582b74a"
+},
+{
+"key": "00000125472-1e2473e348dc",
+"merchant_id": "00000125472",
+"mpn": "183032285",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-honda-accord-9-15-17-sdn-eur-usa-levaia/",
+"source_url": "https://avtomoda.com.ua/content/images/19/25440097504442_+5b5671d185.jpeg",
+"approved_sha256": "b98d0db7b5fef24dbc58dbf6410bae39b8476029c7dea2a6b3bf9cb48fbc61c8"
+},
+{
+"key": "00000125512-2dc9c1d0c4a3",
+"merchant_id": "00000125512",
+"mpn": "183253285",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-hyundai-sonata-17-19-lf-levaia/",
+"source_url": "https://avtomoda.com.ua/content/images/21/65125545868429_+7487539267.jpeg",
+"approved_sha256": "4db84b724f47645ca252a5d99a0a3f5fdf10c3a6f02f780c59f9778b378474ac"
+},
+{
+"key": "00000125530-4f812ef21371",
+"merchant_id": "00000125530",
+"mpn": "183808285",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-jeep-renegade-14-19-levaia/",
+"source_url": "https://avtomoda.com.ua/content/images/14/24401515765671_+f08fa0e683.jpeg",
+"approved_sha256": "b935ffbd916f1c76708c6652800ca2893e2875e50be10f8410120dc01a51db64"
+},
+{
+"key": "00000125540-f77e151c1da0",
+"merchant_id": "00000125540",
+"mpn": "184039285",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-kia-rio-11-17-hb-levaia/",
+"source_url": "https://avtomoda.com.ua/content/images/46/70696767393681_+ac92f2bc63.jpeg",
+"approved_sha256": "43fff26de88ec3230f504dca005bb97eb52bfb2b437218433d147ade1f8ae875"
+},
+{
+"key": "00000125576-bd9889375e5c",
+"merchant_id": "00000125576",
+"mpn": "184438285",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-mazda-cx30-19-levaia/",
+"source_url": "https://avtomoda.com.ua/content/images/23/56584156982028_+47c9114f49.jpeg",
+"approved_sha256": "59079277c132b8e4e0837bba2c10d527d7743fe8efe23974fb580d90460686b0"
+},
+{
+"key": "00000125585-143d7a1c0deb",
+"merchant_id": "00000125585",
+"mpn": "184431286",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-mazda-cx9-16-pravaia/",
+"source_url": "https://avtomoda.com.ua/content/images/32/17124616212406_+92a1039676.jpeg",
+"approved_sha256": "b787d72c8500fdfc78136b3c2d7497befe6c01594d3dae0e77677d81aa2ca06e"
+},
+{
+"key": "00000125601-9118f71999de",
+"merchant_id": "00000125601",
+"mpn": "185073286",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-nissan-nv1500-2500-3500-12-pravaia/",
+"source_url": "https://avtomoda.com.ua/content/images/45/76581543364219_+69bc02f2e8.jpeg",
+"approved_sha256": "e4d79e8571e4246544632d68c7670264919a3452240cdd7e6fa96ac219173ea0"
+},
+{
+"key": "00000125607-4a388b78d3bf",
+"merchant_id": "00000125607",
+"mpn": "185015288",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-nissan-qashqai-10-14-pravaia/",
+"source_url": "https://avtomoda.com.ua/content/images/26/49628874657158_+75983abca9.jpeg",
+"approved_sha256": "4450234d924eda7ab50f367c5a7553b54173371688226bc267a2abeb77f95872"
+},
+{
+"key": "00000125623-5fb316afefe6",
+"merchant_id": "00000125623",
+"mpn": "185426286",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-peugeot-208-12-19-pravaia/",
+"source_url": "https://avtomoda.com.ua/content/images/27/73988085247395_+cdcf112349.png",
+"approved_sha256": "184f83d0b8063f41b1913d8e599f7e4b3721cb0a1e3d178908eaa09a4e88fe51"
+},
+{
+"key": "00000125630-e49d7f9aa316",
+"merchant_id": "00000125630",
+"mpn": "185627285",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-renault-dacia-duster-10-18-levaia/",
+"source_url": "https://avtomoda.com.ua/content/images/17/46780617216323_+bde8499bcd.jpeg",
+"approved_sha256": "886aa3dc74fc3f24ab7f6b5070e29d482804d1c2008b3f7e8a6aabdbf011bcdc"
+},
+{
+"key": "00000125669-64f8dd18d582",
+"merchant_id": "00000125669",
+"mpn": "187085286",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-toyota-highlander-19-pravaia/",
+"source_url": "https://avtomoda.com.ua/content/images/42/60325559477541_+8bb7a27021.jpeg",
+"approved_sha256": "86e70970f15f91121995003c4ed445eb855a4aa21f73c9c4539cc0b1e4dc585b"
+},
+{
+"key": "00000125685-4affde490f12",
+"merchant_id": "00000125685",
+"mpn": "187444285",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-volkswagen-beetle-11-19-levaia/",
+"source_url": "https://avtomoda.com.ua/content/images/4/11506866551354_+180d2e43d7.jpeg",
+"approved_sha256": "0184bf27c1ad0be3edb184af7847210da13e9d4c71d45ceb13985234df18bde0"
+},
+{
+"key": "00000125697-b47aff8dbbec",
+"merchant_id": "00000125697",
+"mpn": "187423285",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-volkswagen-passat-11-15-eur-b7-levaia/",
+"source_url": "https://avtomoda.com.ua/content/images/13/40711023253923_+485c44a8fa.jpeg",
+"approved_sha256": "691db4fece4624509180861e975f8d12461defec7343ad5746db768c2eab040f"
+},
+{
+"key": "00000125699-b272c5916f06",
+"merchant_id": "00000125699",
+"mpn": "187439451",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-volkswagen-passat-11-15-usa-b7-levaia/",
+"source_url": "https://avtomoda.com.ua/content/images/15/50597579222135_+39b1db138e.jpeg",
+"approved_sha256": "016a81a70619a1dba29555e1a8c72dfac87a27e5a58c7d85c7ecdfe406f712d1"
+},
+{
+"key": "00000125700-73a117b37c46",
+"merchant_id": "00000125700",
+"mpn": "187439452",
+"product_url": "https://avtomoda.com.ua/petlia-kapota-volkswagen-passat-11-15-usa-b7-pravaia/",
+"source_url": "https://avtomoda.com.ua/content/images/16/92045869223610_+7159612151.jpeg",
+"approved_sha256": "9babf9441c0dacb3e6636552749c355f0a254ec7445eeefd05450978d700be7a"
+},
+{
+"key": "00000125727-544680f9d06b",
+"merchant_id": "00000125727",
+"mpn": "183477275",
+"product_url": "https://avtomoda.com.ua/fyksator-zamka-kapota-mazda-3-bk-04-09-hb/",
+"source_url": "https://avtomoda.com.ua/content/images/32/57063945415323_+95abf474f5.jpeg",
+"approved_sha256": "e42b6ddf2d12e8fd9a95d2fd26610f0524b07cc3204cbc5d3cf328ed78210496"
+},
+{
+"key": "00000127788-c78de44d5d29",
+"merchant_id": "00000127788",
+"mpn": "188168F5P",
+"product_url": "https://avtomoda.com.ua/fonar-zadnyi-lexus-rx-09-12-levyi-v-bampere-aktyvnyi/",
+"source_url": "https://avtomoda.com.ua/content/images/3/39748500543047_+b220f46d3b.jpg",
+"approved_sha256": "8868322b6ccecb1a90607569dbbb3fa6a60d8cffceb7e200fb7f22e21098ff12"
+},
+{
+"key": "00000130277-d4086641ef72",
+"merchant_id": "00000130277",
+"mpn": "181447322",
+"product_url": "https://avtomoda.com.ua/nakladka-kryla-bmw-5-g30-g31-17-20-peredneho-pravaia-chernaia-hliantsevaia/",
+"source_url": "https://avtomoda.com.ua/content/images/22/23991750262277_+3e3efe3d53.jpg",
+"approved_sha256": "4db4fae6ce5bd9cfcda341c01614987c6a0738113e97cdb7c30971a2329c08c6"
+},
+{
+"key": "00000130281-f8ea3bf224de",
+"merchant_id": "00000130281",
+"mpn": "181450522",
+"product_url": "https://avtomoda.com.ua/nakladka-kryla-bmw-x1-f48-15-20-zadniaia-pravaia/",
+"source_url": "https://avtomoda.com.ua/content/images/26/91019882676429_+b30f82b726.png",
+"approved_sha256": "739b3cec605cb192cdbb5da1ca9c0843fe06ebf3855304614f80df2bf1950740"
+},
+{
+"key": "00000130284-89efcfbb554e",
+"merchant_id": "00000130284",
+"mpn": "181427521",
+"product_url": "https://avtomoda.com.ua/nakladka-kryla-bmw-x3-f25-10-14-zadniaia-levaia-krome-m-sport-chernaia-tekstura/",
+"source_url": "https://avtomoda.com.ua/content/images/45/62140701926375_+fb60d6a099.png",
+"approved_sha256": "bf59830f443de22fd39bb137071ea0a9af83ffc1ca6a0193a12e928c6452d83f"
+},
+{
+"key": "00000130293-7bdf192840de",
+"merchant_id": "00000130293",
+"mpn": "181726336",
+"product_url": "https://avtomoda.com.ua/nakladka-kryla-chevrolet-trax-17-peredniaia-pravaia-chernaia-tekstura/",
+"source_url": "https://avtomoda.com.ua/content/images/48/98704433405846_+7ec36fdc4f.jpg",
+"approved_sha256": "85c4f8d7345c8ed6b722f9e3e47864d135f725fa7e555d1348d9021508de06f6"
+},
+{
+"key": "00000130299-20c510ac8a37",
+"merchant_id": "00000130299",
+"mpn": "182827322",
+"product_url": "https://avtomoda.com.ua/nakladka-kryla-ford-edge-15-18-peredneho-pravaia-chernaia-tekstura/",
+"source_url": "https://avtomoda.com.ua/content/images/37/46768444548261_+90eccd9bf6.jpg",
+"approved_sha256": "1879ce524af1ea255d5569ca47f37cb95fc8f5bf067a56054a31ee23f0440c0c"
+},
+{
+"key": "00000130305-29fb0fb9f6aa",
+"merchant_id": "00000130305",
+"mpn": "182817336",
+"product_url": "https://avtomoda.com.ua/nakladka-kryla-ford-escape-kuga-13-16-peredniaia-pravaia-bez-otv.-p-tron/",
+"source_url": "https://avtomoda.com.ua/content/images/1/nakladka-kryla-ford-escape-kuga-13-16-peredniaia-pravaia-bez-otv.-p-tron-70635477624349_+0e9506194e.jpg",
+"approved_sha256": "163e1c55c7460fd92ba1c530f0d41f49ba03976de0116b6458ec7389e0232236"
+},
+{
+"key": "00000130613-3309e3fbb13b",
+"merchant_id": "00000130613",
+"mpn": "186408993",
+"product_url": "https://avtomoda.com.ua/nakladka-kapota-skoda-fabia-roomster-07-10-chernaia/",
+"source_url": "https://avtomoda.com.ua/content/images/27/30424544925030_+482f7880d3.png",
+"approved_sha256": "d0b211be174d58318b2b818a8e1ad5f5cd053e4dbcda5e6c249968d142592cad"
+},
+{
+"key": "00000135165-ca6c146edcd9",
+"merchant_id": "00000135165",
+"mpn": "81555-13510",
+"product_url": "https://avtomoda.com.ua/tsokol-lampy-zadneho-fonaria-toyota-prado-120-03-09/",
+"source_url": "https://avtomoda.com.ua/content/images/44/60492921784281_+d976736dfd.png",
+"approved_sha256": "64ed13f5331dccca2e35137baa8e1d6d439a74520802589c2c0c3d6ca30b1513"
+},
+{
+"key": "00000139780-db50027c0ae4",
+"merchant_id": "00000139780",
+"mpn": "99451787602",
+"product_url": "https://avtomoda.com.ua/fonar-zadnyi-volkswagen-polo-sedan-2010-2015-pravyi/108975/",
+"source_url": "https://avtomoda.com.ua/content/images/26/17428382280062_+3211c2b083.png",
+"approved_sha256": "398629663b807e9348186bbf9e75e75af26dffde9ac732f63394c8ce469f152d"
+},
+{
+"key": "00000141162-dc4bd186db59",
+"merchant_id": "00000141162",
+"mpn": "A1668200074",
+"product_url": "https://avtomoda.com.ua/otrazhatel-zadn.-bampera-mercedes-benz-gle166-15-19-levyi/109020/",
+"source_url": "https://avtomoda.com.ua/content/images/21/57309546052734_+6dbf90993d.png",
+"approved_sha256": "e47f0927b0daebd2715cc1d10a0e303ae7c5e664ed252570640f4fb479e3a92a"
+},
+{
+"key": "00000151010-af58fae3a498",
+"merchant_id": "00000151010",
+"mpn": "317-19A2R-AS",
+"product_url": "https://avtomoda.com.ua/fonar-zadnyi-honda-crv-12-15-pra.-verkhnia-chastyna/",
+"source_url": "https://avtomoda.com.ua/content/images/39/fonar-zadnyi-honda-crv-12-15-pra.-verkhnia-chastyna-34538216611352_+4b8068427c.png",
+"approved_sha256": "d0ccbded729893f0c1ff7de19d7f7301f645cc7c739a5f3c6f237dbb76ad103d"
+},
+{
+"key": "00000151050-dd19b99ff58b",
+"merchant_id": "00000151050",
+"mpn": "321-1326L-AS",
+"product_url": "https://avtomoda.com.ua/fonar-zadnyi-hyundai-sonata-17-19-lf-liv.-vnutrishnii-halohen/",
+"source_url": "https://avtomoda.com.ua/content/images/27/33142657104214_+7a5a7b2439.png",
+"approved_sha256": "1774fe88902b3caafaff2ac8fc843bfd0190fac167ed758bbb532e3a7992f7e0"
+},
+{
+"key": "00000151094-88fd3d19bdde",
+"merchant_id": "00000151094",
+"mpn": "324-1916R-AS",
+"product_url": "https://avtomoda.com.ua/fonar-zadnyi-lexus-rx-15-19-pra.-bez-lamp-led-zovnishnii/",
+"source_url": "https://avtomoda.com.ua/content/images/16/85482333942838_+2032006999.png",
+"approved_sha256": "01c5daa0d3df02de72351c2a6bf3d2b9e1fedec781676409269e47da151cb442"
+},
+{
+"key": "00000151114-877a2b725d35",
+"merchant_id": "00000151114",
+"mpn": "216-19AKR-UE",
+"product_url": "https://avtomoda.com.ua/fonar-zadnyi-mazda-cx5-17-21-pra.-bez-lamp-led-wy21e-zovnishnii/",
+"source_url": "https://avtomoda.com.ua/content/images/33/50249329931534_+34a82c9504.png",
+"approved_sha256": "8bc961eeca793a26d6280f0dedde6d643e4c93b64780a0bc81a60d83ed9353cb"
+},
+{
+"key": "00000151145-71d1c9792924",
+"merchant_id": "00000151145",
+"mpn": "215-1326L-LD-UE",
+"product_url": "https://avtomoda.com.ua/fonar-zadnyi-nissan-qashqai-14-17-rogue-sport-17-19-liv.-bez-lamp-led-w21w-vnutrishnii/",
+"source_url": "https://avtomoda.com.ua/content/images/12/90148909649191_+73ecc4a2e9.png",
+"approved_sha256": "e17d380707acf990a9dc5659d4c32caf38f106b5a82fbf4edace306f8ec05c33"
+},
+{
+"key": "00000151178-d74fcfaf86fc",
+"merchant_id": "00000151178",
+"mpn": "665-1942L-UE",
+"product_url": "https://avtomoda.com.ua/fonar-zadnyi-skoda-octavia-17-20-a7-wagon-liv.-bez-lamp-led-py21w-p21w-h21w/",
+"source_url": "https://avtomoda.com.ua/content/images/21/fonar-zadnyi-skoda-octavia-17-20-a7-wagon-liv.-bez-lamp-led-py21w-p21w-h21w-43119560806626_+0c6f74e2dd.png",
+"approved_sha256": "e1b636b18298301b6305b8b4c054370f9b99b4b9d86049cc5a2473e55c22a6b7"
+},
+{
+"key": "00000151202-59f23206bd85",
+"merchant_id": "00000151202",
+"mpn": "312-19ASR-AS",
+"product_url": "https://avtomoda.com.ua/fonar-zadnyi-toyota-camry-17-21-xv70-le-xle-pra.-zovnishnii-lle-hybrid-usa-built/",
+"source_url": "https://avtomoda.com.ua/content/images/12/63827225061847_+a5ce26a98c.png",
+"approved_sha256": "302fa5b4caaeed6e796ec98a8699ad32778ecfc0a0e634aa4776343351bbdba5"
+},
+{
+"key": "00000151226-c34a8d63cb78",
+"merchant_id": "00000151226",
+"mpn": "212-19CDL-UE",
+"product_url": "https://avtomoda.com.ua/fonar-zadnyi-toyota-corolla-19-e21-eur-liv.-bez-lamp-led-wy21w-zovnishnii-led-wy21w/",
+"source_url": "https://avtomoda.com.ua/content/images/35/96296797813128_+aa8f54b3d9.png",
+"approved_sha256": "014668fb3ddbf3441dfbb3d974bb082769c5f2f3cb77966d5e74f778574031f6"
+},
+{
+"key": "00000156819-ebd267e6e4cb",
+"merchant_id": "00000156819",
+"mpn": "214-1952L-AE-CR",
+"product_url": "https://avtomoda.com.ua/fonar-zadnyi-mitsubishi-l200-96-05-livyi/",
+"source_url": "https://avtomoda.com.ua/content/images/5/fonar-zadnyi-mitsubishi-l200-96-05-livyi-75568507955359_+28128a069f.jpg",
+"approved_sha256": "c7bd82d6ae65698e36336fed1939a34114a02fe90f1d95b6e3c9cce0f5fd9fdc"
+},
+{
+"key": "00000159701-199038ccfae2",
+"merchant_id": "00000159701",
+"mpn": "187044F3T",
+"product_url": "https://avtomoda.com.ua/fonar-zadnyi-toyota-prius-12-15-levyi/",
+"source_url": "https://avtomoda.com.ua/content/images/26/fonar-zadnyi-toyota-prius-12-15-levyi-55656556251448_+7c5b288976.jpg",
+"approved_sha256": "6d79a771cc736fa09128bf5f61a05872b982530739878d6ffc2a348ff82ad278"
+},
+{
+"key": "00000163898-2472e683bf72",
+"merchant_id": "00000163898",
+"mpn": "638307689R",
+"product_url": "https://avtomoda.com.ua/zashch-dvyh-dacia-renault-dokker-2012-pravaia/",
+"source_url": "https://avtomoda.com.ua/content/images/30/zashch-dvyh-dacia-renault-dokker-2012-pravaia-54820744714810_+3e5ad87148.jpg",
+"approved_sha256": "7402c4d85574bb78250b2deb84dcf1617ec08453c5b702c42fc2aaa6a47bb8c7"
+}
+]
