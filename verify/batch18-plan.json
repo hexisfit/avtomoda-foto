@@ -1,0 +1,666 @@
+[
+{
+"key": "00000008685-c8ebb58fc0a9",
+"merchant_id": "00000008685",
+"mpn": "8463234011",
+"product_url": "https://avtomoda.com.ua/perekliuchatel-kruyz-kontrolia-toyota-lexus/",
+"source_url": "https://avtomoda.com.ua/content/images/49/72607063087139_+390a00f28e.jpeg",
+"approved_sha256": "1086c72ae7ad822075b8064efbf6fe0a6626a79a4a1bef79b4aa161260fdd0cc"
+},
+{
+"key": "00000011778-6db997e495e7",
+"merchant_id": "00000011778",
+"mpn": "254294A000",
+"product_url": "https://avtomoda.com.ua/bachok-rasshyrytelnyi-hyundai-h1-97-07/",
+"source_url": "https://avtomoda.com.ua/content/images/38/43452389309916_+b38474e6c9.jpeg",
+"approved_sha256": "1733e2fe4c2c6de15cffd8c2b918dabeccbc3fc6ced1bab1597f82e1b1aed60e"
+},
+{
+"key": "00000091289-a41f6171bb67",
+"merchant_id": "00000091289",
+"mpn": "FT95430",
+"product_url": "https://avtomoda.com.ua/knopky-ta-peremykachi/81995/",
+"source_url": "https://avtomoda.com.ua/content/images/46/52585952533792_+b197a80095.jpeg",
+"approved_sha256": "e8cb817ee5156d65e5188417bfa492611984c2913aa6e8c1ebf3683faf881194"
+},
+{
+"key": "00000095495-580a48461840",
+"merchant_id": "00000095495",
+"mpn": "99411482501",
+"product_url": "https://avtomoda.com.ua/perekliuchatel-sveta-far-vw-golf-v-golf-passat-b6-jetta-05-10-s-ptf/",
+"source_url": "https://avtomoda.com.ua/content/images/46/26965614361721_+a6ffa645ec.jpeg",
+"approved_sha256": "eb40109832aff56ffc18f361c2f7bb3ec29154a51500869ad596e6b8084d1f59"
+},
+{
+"key": "00000096661-536d9ecd4f25",
+"merchant_id": "00000096661",
+"mpn": "986202E001",
+"product_url": "https://avtomoda.com.ua/bachky-omyvacha-i-rozshyriuvacha/54287/",
+"source_url": "https://avtomoda.com.ua/content/images/38/77291770421376_+56b2242c5a.jpeg",
+"approved_sha256": "52aae156d237eaa7e2ab5b39abadf96d12336bcc19d176856effb7df41ea4d84"
+},
+{
+"key": "00000102616-a84d3c64f86c",
+"merchant_id": "00000102616",
+"mpn": "SM5813",
+"product_url": "https://avtomoda.com.ua/opora-peredneho-amortyzatora-jeep-cherokee-13-17-dodge-dart-13-16-levaia/",
+"source_url": "https://avtomoda.com.ua/content/images/3/23667097055369_+6457cdaefe.jpg",
+"approved_sha256": "2ad4442897c5153f3fa519ba5bd0f9f8917cceb4527e5d60c865339eab3d168b"
+},
+{
+"key": "00000111032-f698d597d221",
+"merchant_id": "00000111032",
+"mpn": "64586095",
+"product_url": "https://avtomoda.com.ua/nissan-juke-2010-2019-nakladka-na-zadnyi-bamper-nerzh./",
+"source_url": "https://avtomoda.com.ua/content/images/11/44024294704083_+695eda35ce.jpeg",
+"approved_sha256": "3d3a0ea7ff0562f3ad3cc12ab9f06afd06438c0812dda7ac9e315d7fedc87a5e"
+},
+{
+"key": "00000111034-a5219b7dd918",
+"merchant_id": "00000111034",
+"mpn": "64503721",
+"product_url": "https://avtomoda.com.ua/nissan-micra-k12-2003-2010-nyzhnye-moldynhy-stekol-6-sht-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/12/36405129297669_+4379c24508.jpeg",
+"approved_sha256": "15bd2036f55b99776bc1c518b228aa28ad078a09a5d36f0cbeefb97f06bc4c72"
+},
+{
+"key": "00000111035-8715e483cf77",
+"merchant_id": "00000111035",
+"mpn": "64501352",
+"product_url": "https://avtomoda.com.ua/nissan-np300-1999-2015-nakladky-na-porohy-4-sht-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/13/60420669785256_+06add17c0f.jpeg",
+"approved_sha256": "789cdac48989cc47bd31d723e34c7fcfc105747ef0c0542bd2009904a236d388"
+},
+{
+"key": "00000111045-03234bc811dd",
+"merchant_id": "00000111045",
+"mpn": "6450139n",
+"product_url": "https://avtomoda.com.ua/nissan-qashqai-2014-nakladky-na-plastykovye-porohy-2-sht-nerzh./",
+"source_url": "https://avtomoda.com.ua/content/images/20/84503846477783_+d58f75987b.jpeg",
+"approved_sha256": "cef92c0ca6faaf25be945bc4ac8088d46ef8064267428488357a830cd4dd8b18"
+},
+{
+"key": "00000111067-f317afebda67",
+"merchant_id": "00000111067",
+"mpn": "6458335",
+"product_url": "https://avtomoda.com.ua/opel-crossland-x-2017-2020-nakladka-na-zadnyi-bamper-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/41/opel-crossland-x-2017-2020-nakladka-na-zadnyi-bamper-nerzh-63749513823868_+797b7758f6.png",
+"approved_sha256": "c72ac6f6d6bde723a768a053a3a1f12f343d70d7263922b1fae550b642665c05"
+},
+{
+"key": "00000111072-a4a6e5826e9d",
+"merchant_id": "00000111072",
+"mpn": "64573870",
+"product_url": "https://avtomoda.com.ua/opel-insignia-2017-nakladky-dvernykh-stoek-nerzh./",
+"source_url": "https://avtomoda.com.ua/content/images/45/19364666184964_+20c218f658.jpeg",
+"approved_sha256": "a7310fffd4fb5ede1b28fde39327817e38e68d9fc537b5ba04145d42b58450d6"
+},
+{
+"key": "00000111085-ff1a9531fa07",
+"merchant_id": "00000111085",
+"mpn": "64578584",
+"product_url": "https://avtomoda.com.ua/peugeot-3008-2016-nakladky-dvernykh-stoek-nerzh./",
+"source_url": "https://avtomoda.com.ua/content/images/8/21080360780178_+d8f243b4e1.jpeg",
+"approved_sha256": "8dff497e2101ee4106e685d846cdefd2315b13fc1990f581818f5b023e8a2340"
+},
+{
+"key": "00000111088-cd51dc232587",
+"merchant_id": "00000111088",
+"mpn": "646d1188",
+"product_url": "https://avtomoda.com.ua/peugeot-406-nakladky-na-porohy-4-sht-nerzh./",
+"source_url": "https://avtomoda.com.ua/content/images/11/64013298609442_+c10368b70b.jpeg",
+"approved_sha256": "2f35afc804e37031cdc8ad43843a63e05a6fb6aea34f476904627a895de026b2"
+},
+{
+"key": "00000111097-3f283f173bea",
+"merchant_id": "00000111097",
+"mpn": "363276",
+"product_url": "https://avtomoda.com.ua/peugeot-partner-rifter-2019-nakladka-nad-nomerom-nerzh./",
+"source_url": "https://avtomoda.com.ua/content/images/25/75167858259679_+f9e345ed7a.jpg",
+"approved_sha256": "6bc4fe01492a41c486fdee76e53104b3ce594d91dea5f227610ac7101c971e45"
+},
+{
+"key": "00000111100-6ac104fcf5b6",
+"merchant_id": "00000111100",
+"mpn": "6455131W3",
+"product_url": "https://avtomoda.com.ua/peugeot-partner-rifter-2019-nakladky-na-stopy-2-sht-abs/",
+"source_url": "https://avtomoda.com.ua/content/images/20/80487469719572_+d6a9b68c4d.jpeg",
+"approved_sha256": "d2c637da2c3149d965d6e22cdb68b45a1013cf5d67c90c7c1e1a837fcc51ae48"
+},
+{
+"key": "00000111103-edcab7b65aa2",
+"merchant_id": "00000111103",
+"mpn": "645864954",
+"product_url": "https://avtomoda.com.ua/porsche-macan-2014-nakladka-na-zadnyi-bamper-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/23/12316519551385_+55c3cbda35.jpeg",
+"approved_sha256": "cfb3a07ca00a7b7af12b54299ba14cfd88aaf899f4aa348707dd6f32d295e7e0"
+},
+{
+"key": "00000111118-5a9d817c2b86",
+"merchant_id": "00000111118",
+"mpn": "6453423518",
+"product_url": "https://avtomoda.com.ua/renault-duster-2018-nakladky-na-zadnye-otrazhately-2-sht-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/37/renault-duster-2018-nakladky-na-zadnye-otrazhately-2-sht-nerzh-60459895618083_+452900cf17.png",
+"approved_sha256": "5e39f8d7f7a20f1a3abdb41af5fa6b46f36cfeeb84af7d47a4d029aebec8c00d"
+},
+{
+"key": "00000111120-1aec8473a3b6",
+"merchant_id": "00000111120",
+"mpn": "64457457",
+"product_url": "https://avtomoda.com.ua/renault-fluence-2013-nakladky-na-reshetku-bampera-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/39/91841904141429_+d79461584d.jpeg",
+"approved_sha256": "464b0e6902b9f308c01e062c7b3f7d5ff8018cae265df84bf740e43ddc50eaeb"
+},
+{
+"key": "00000111128-aab8e6a8a59e",
+"merchant_id": "00000111128",
+"mpn": "64582351",
+"product_url": "https://avtomoda.com.ua/renault-master-movano-2011-trafic-vivaro-2014-nakladky-na-ruchky-4-sht-2-otverstyia-abs/",
+"source_url": "https://avtomoda.com.ua/content/images/19/renault-master-movano-2011-trafic-vivaro-2014-nakladky-na-ruchky-4-sht-2-otverstyia-abs-82568024749946_+d1f1bf8a15.png",
+"approved_sha256": "a6b158d458edb6e1806c9db1fe3fca61e644b9dc81f3a192959fb153bbbd35e2"
+},
+{
+"key": "00000111143-c248fb7e0988",
+"merchant_id": "00000111143",
+"mpn": "64550745",
+"product_url": "https://avtomoda.com.ua/seat-alhambra-2010-nakladka-na-zadnyi-poroh-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/6/31789597281787_+9ecbced0e5.jpeg",
+"approved_sha256": "91454b2562950dcd135ab3a580152a645e368c583c9ce592bdc24c2190cae829"
+},
+{
+"key": "00000111144-acf8a29c4765",
+"merchant_id": "00000111144",
+"mpn": "64590779",
+"product_url": "https://avtomoda.com.ua/seat-arona-2017-nakladka-na-zadnyi-bamper-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/7/11144069611465_+7ed55e6955.jpeg",
+"approved_sha256": "956b7c0cd7318635e5742455d36f7ff529fbb8156c302c45058364c38cefa719"
+},
+{
+"key": "00000111148-4257582c71c9",
+"merchant_id": "00000111148",
+"mpn": "64550739",
+"product_url": "https://avtomoda.com.ua/seat-tarraco-2018-nakladka-na-zadnyi-bamper/",
+"source_url": "https://avtomoda.com.ua/content/images/11/59809023104864_+a30d8c43d3.jpeg",
+"approved_sha256": "14bf03694db0f9294339c316813be6818367dc21d111546dea37e7ff3753a834"
+},
+{
+"key": "00000111178-a573631473d6",
+"merchant_id": "00000111178",
+"mpn": "64444687",
+"product_url": "https://avtomoda.com.ua/toyota-corolla-2013-2019-nakladky-na-reshetku-radyatora-2017-2019-nerzh./",
+"source_url": "https://avtomoda.com.ua/content/images/36/70876392513888_+32dd1af187.jpeg",
+"approved_sha256": "6991afcbcf1d60fefcd37a25a2b2fd637c0aee2b1fde0c0f6cd36ec72719f9ea"
+},
+{
+"key": "00000111181-2fa95730c11d",
+"merchant_id": "00000111181",
+"mpn": "6455137",
+"product_url": "https://avtomoda.com.ua/toyota-hilux-2006-2015-nakladky-na-stopy-2-sht-plast/",
+"source_url": "https://avtomoda.com.ua/content/images/38/53255387188651_+60c6f5fc48.jpeg",
+"approved_sha256": "d2d61e04a846d604c72612efe336f9caadfffe6d3cb016119f2150c9cbd024f8"
+},
+{
+"key": "00000111188-8ed596f5e3bc",
+"merchant_id": "00000111188",
+"mpn": "64445691",
+"product_url": "https://avtomoda.com.ua/toyota-rav-4-2013-2018-nakladky-dvernykh-stoek-8-sht-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/45/71979622433626_+3ed632b883.jpeg",
+"approved_sha256": "825f51c4584c8cf868038c86943a7721deeb7850292dd4028c259b6c9e802a51"
+},
+{
+"key": "00000111195-61a659c26e04",
+"merchant_id": "00000111195",
+"mpn": "64557523",
+"product_url": "https://avtomoda.com.ua/volkswagen-caddy-2015-2020-nakladky-na-reshetku-radyatora-2-sht-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/29/volkswagen-caddy-2015-2020-nakladky-na-reshetku-radyatora-2-sht-nerzh-70147106642411_+5af52b800a.png",
+"approved_sha256": "2f8288d964c777be5f97ca4af1981d8a53bbbd13e03418180ac5d6aa3c493216"
+},
+{
+"key": "00000111208-b74760444b16",
+"merchant_id": "00000111208",
+"mpn": "6445799",
+"product_url": "https://avtomoda.com.ua/volkswagen-jetta-2014-2018-nakladky-na-reshetku-radyatora-nerzh./",
+"source_url": "https://avtomoda.com.ua/content/images/9/87767879810245_+3df7443c8f.jpeg",
+"approved_sha256": "c4207c38b14bc583d56f8d16ae9ba8a57b3aeb318ae5876d4fcbfff8150548fd"
+},
+{
+"key": "00000111216-bce6e327c868",
+"merchant_id": "00000111216",
+"mpn": "64555122",
+"product_url": "https://avtomoda.com.ua/volkswagen-passat-b8-2019-nakladky-na-protyvotumanky-2-sht-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/16/94078369212173_+d550531c39.jpeg",
+"approved_sha256": "f73cd5d146fd01acad5532cac4966d2f8f45f55b1d7b05a560d7871d74d672f5"
+},
+{
+"key": "00000111220-184805e59324",
+"merchant_id": "00000111220",
+"mpn": "6455339",
+"product_url": "https://avtomoda.com.ua/volkswagen-sharan-2010-nakladka-na-zadnyi-bamper-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/20/82201988544792_+7c71ee94aa.jpeg",
+"approved_sha256": "e951b37d78d9b2a6ba468995043eda6f4c613d7ce03c18f0bc340e56db5a7aca"
+},
+{
+"key": "00000111221-0f0fb237f31d",
+"merchant_id": "00000111221",
+"mpn": "6458347",
+"product_url": "https://avtomoda.com.ua/volkswagen-t-cross-2019-nakladka-na-zadnyi-bamper/",
+"source_url": "https://avtomoda.com.ua/content/images/21/52868242466101_+a227459acb.jpeg",
+"approved_sha256": "20d35f41e0fb86bec50d418de7eb0d1b65a0aa734af1c673217c6478ee3964e8"
+},
+{
+"key": "00000111226-c2aba612f364",
+"merchant_id": "00000111226",
+"mpn": "64557751",
+"product_url": "https://avtomoda.com.ua/volkswagen-t5-2003-2010-nakladky-na-reshetku-radyatora-2-sht-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/26/55152269900300_+6041b8b8fc.jpeg",
+"approved_sha256": "cd5585bdf05709dc58df4a5fba2db8cd0754224b355152f6fa82507fb29b6c0a"
+},
+{
+"key": "00000111227-8befc356a1ce",
+"merchant_id": "00000111227",
+"mpn": "6450263M",
+"product_url": "https://avtomoda.com.ua/volkswagen-t5-2010-2015-nakladky-na-vnutrennye-porohy-nerzh-3-dvery-multivan/",
+"source_url": "https://avtomoda.com.ua/content/images/27/61623314815566_+bd80d4cf81.jpeg",
+"approved_sha256": "1924fdb8b80e96e147ec7a39580dd2fab4958ebc06ddffd4a2f4f76b6ff6e0e7"
+},
+{
+"key": "00000111281-48b8055dcad1",
+"merchant_id": "00000111281",
+"mpn": "2542092",
+"product_url": "https://avtomoda.com.ua/fiat-tipo-2016-nakladky-na-porohy-4-sht-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/6/25162244756658_+6b6c98396c.jpeg",
+"approved_sha256": "d80bbf181b706f5bc734bb966e449955d83c704e279cb9473f7ede7b84d94f56"
+},
+{
+"key": "00000111285-08a118424892",
+"merchant_id": "00000111285",
+"mpn": "2625082",
+"product_url": "https://avtomoda.com.ua/ford-courier-2014-2018-nakladky-na-reshetku-bampera-2-sht-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/9/77787246580840_+37e67ebf05.jpeg",
+"approved_sha256": "24064c1c9195554a4db2ddc61a21c35da7e6698d56fbf66cc7a2b4382daa116e"
+},
+{
+"key": "00000111298-d54a9db74fca",
+"merchant_id": "00000111298",
+"mpn": "2626081F",
+"product_url": "https://avtomoda.com.ua/ford-transit-2019-nakladky-na-reshetku-radyatora-4-sht-nerzh/",
+"source_url": "https://avtomoda.com.ua/content/images/37/12596863139709_+8f525140f6.jpeg",
+"approved_sha256": "6984bfb8b94cf27bd35140e28a48c90298e03fd7f35c05a143ceb4c1a4d22985"
+},
+{
+"key": "00000117466-bef349cecfba",
+"merchant_id": "00000117466",
+"mpn": "CP9Z17A605A",
+"product_url": "https://avtomoda.com.ua/zalyvnaia-horlovyna-bachka-omyvatelia-ford-focus-iii-11-18/",
+"source_url": "https://avtomoda.com.ua/content/images/23/70263612739317_+9d86690784.jpg",
+"approved_sha256": "96a5d089949d8c62dbd5006a37e3845c6cf4d6c7ba952089b1a9d58c51d3d725"
+},
+{
+"key": "00000118454-aaf225b9b0ca",
+"merchant_id": "00000118454",
+"mpn": "B18024",
+"product_url": "https://avtomoda.com.ua/knopka-vkliuchenyia-avaryinoi-syhnalyzatsyy-audi-a6-avant-a7-2011-2016/",
+"source_url": "https://avtomoda.com.ua/content/images/4/51443131282320_+ea857e34c5.png",
+"approved_sha256": "bfd71e9cf63ec64c1b6623bbe4ccb46143bef6af42ae3d400845410c12dddadc"
+},
+{
+"key": "00000118502-d639d9dbc9d8",
+"merchant_id": "00000118502",
+"mpn": "662269",
+"product_url": "https://avtomoda.com.ua/knopky-steklopodemnyka-volkswagen-passat-b6-b7-cc-amarok-jetta-tiguan-golf-v-vi-polo-touran-seat-al/",
+"source_url": "https://avtomoda.com.ua/content/images/47/71766799609815_+2bf850e5c8.jpeg",
+"approved_sha256": "3014668b8444aa8566a03bad429ff337dca11721ea40871f744c49c5dc24f467"
+},
+{
+"key": "00000118587-5c9defa0f5a7",
+"merchant_id": "00000118587",
+"mpn": "662386",
+"product_url": "https://avtomoda.com.ua/knopka-steklopodemnyka-skoda-fabia-00-07-zadn.-prav/",
+"source_url": "https://avtomoda.com.ua/content/images/5/53151147620046_+dedc1d1080.jpeg",
+"approved_sha256": "88a859972f67d64d9c85a091334914db18d0afed065f3b5e5e1c17544bb9ab9a"
+},
+{
+"key": "00000118596-6c580e0dac7e",
+"merchant_id": "00000118596",
+"mpn": "96288872",
+"product_url": "https://avtomoda.com.ua/knopka-vkliuchenyia-perednykh-ptf-daewoo-matiz-98-14/",
+"source_url": "https://avtomoda.com.ua/content/images/43/86360545742668_+0fe03670cb.jpeg",
+"approved_sha256": "4e5f6fcb06da71ab306631e47e4756a3d7230a2da016c8fdcfc8b05e861c4b20"
+},
+{
+"key": "00000118598-b262a1906357",
+"merchant_id": "00000118598",
+"mpn": "96417454",
+"product_url": "https://avtomoda.com.ua/knopka-steklopodemnyka-cevrolet-lacetti-03-13-peredzadn.-prav/",
+"source_url": "https://avtomoda.com.ua/content/images/44/61034576933994_+b976669496.jpeg",
+"approved_sha256": "4b1afabd3a560470bac7f8b6e4b4ac07cd8da2102924629f84efe65cb553483d"
+},
+{
+"key": "00000118638-37274e0fcaca",
+"merchant_id": "00000118638",
+"mpn": "99271602701",
+"product_url": "https://avtomoda.com.ua/knopka-stoianochnoho-tormoza-volkswagen-tiguan-12-17-sharan-10-16/",
+"source_url": "https://avtomoda.com.ua/content/images/18/56280201529089_+0c73c3dbbf.jpeg",
+"approved_sha256": "7c165e31419366b3e44c2629d6ba0365ddcef5221536fc615c08e700cc8e5563"
+},
+{
+"key": "00000118851-069c89dbaf63",
+"merchant_id": "00000118851",
+"mpn": "18K75071",
+"product_url": "https://avtomoda.com.ua/knopka-vkliuchenyia-avaryinoi-syhnalyzatsyy-renault-logan-sandero-13-scenic-iii-09-15-tsentr.zamok/",
+"source_url": "https://avtomoda.com.ua/content/images/26/knopka-vkliuchenyia-avaryinoi-syhnalyzatsyy-renault-logan-sandero-13-scenic-iii-09-15-tsentr.zamok-54369083242838_+2a16f21c3b.png",
+"approved_sha256": "65ba4ae9bd4c0ebed726c41a5a268233006aff9d92ea74ce1c733a7fa37a3790"
+},
+{
+"key": "00000118899-12ad239b8f33",
+"merchant_id": "00000118899",
+"mpn": "99410633201",
+"product_url": "https://avtomoda.com.ua/perekliuchatel-sveta-far-vw-passat-b5-97-01-skoda-octavia-tour-superb-01-08-avto-s-ptf/",
+"source_url": "https://avtomoda.com.ua/content/images/48/92931053247891_+77136b1061.jpeg",
+"approved_sha256": "b8c87be651c522a7ff5daa691518e4e9e8d11ca88a185cd2beb7e72c1dd9421f"
+},
+{
+"key": "00000118903-a77f17265950",
+"merchant_id": "00000118903",
+"mpn": "99411780801",
+"product_url": "https://avtomoda.com.ua/perekliuchatel-sveta-far-audi-a4-05-08-avto-s-ptf/",
+"source_url": "https://avtomoda.com.ua/content/images/32/72017608749350_+c0f763e1fc.jpeg",
+"approved_sha256": "57ed4d5ba683628e7bcd87cea5cdb1b1271fed6a7fbc5ec6d466d131bcdb05b6"
+},
+{
+"key": "00000118910-95f075b6560b",
+"merchant_id": "00000118910",
+"mpn": "18K32945",
+"product_url": "https://avtomoda.com.ua/perekliuchatel-sveta-far-renault-duster-10-18-logan-sandero-13-dokker-lodgy-12-s-ptfsyhnal/",
+"source_url": "https://avtomoda.com.ua/content/images/35/61741648719421_+064d61d4d3.jpeg",
+"approved_sha256": "fd874da7a42a90dff7b552239ac0505dda3dfc0520a392dd44107cb6b04a9fd6"
+},
+{
+"key": "00000118912-b2bd529fbd13",
+"merchant_id": "00000118912",
+"mpn": "440396",
+"product_url": "https://avtomoda.com.ua/perekliuchatel-sveta-far-vw-lt-mercedes-sprinter-vito-96-06-stekloochyst-avaryin-ostan/",
+"source_url": "https://avtomoda.com.ua/content/images/36/77139722074826_+44ec9350a1.jpeg",
+"approved_sha256": "5e7b088fadfc98cf4253f8d5c3a1037d3d001fe3fda09d50b419a8e909dd49c5"
+},
+{
+"key": "00000118914-678bbdb6cdd6",
+"merchant_id": "00000118914",
+"mpn": "4231100701",
+"product_url": "https://avtomoda.com.ua/perekliuchatel-sveta-far-vw-golf-vi-golf-passat-b7-jetta-11-tiguan-amarok-transporter-avto-svet/",
+"source_url": "https://avtomoda.com.ua/content/images/38/64484930845357_+159aecaa37.jpeg",
+"approved_sha256": "95de10e3ed97c4376af00054c0326d09ca8e7f76660321043fc4f2bdb1a90b72"
+},
+{
+"key": "00000118920-8f05e499bb09",
+"merchant_id": "00000118920",
+"mpn": "103 333",
+"product_url": "https://avtomoda.com.ua/perekliuchatel-stekloochystytelia-volkswagen-transporter-t3-79-92/",
+"source_url": "https://avtomoda.com.ua/content/images/41/65278957758707_+a14403ecbf.jpeg",
+"approved_sha256": "b10a8de5b28fd10ebcf3e9075fbfeee552e26af96f374c1e1af38a283449c8bb"
+},
+{
+"key": "00000118922-5579534ab9eb",
+"merchant_id": "00000118922",
+"mpn": "99530062301",
+"product_url": "https://avtomoda.com.ua/perekliuchatel-podrulevoi-audi-a3-96-12-a6-94-04-skoda-fabia-99-14-octavia-tour-vw-golf-iv/",
+"source_url": "https://avtomoda.com.ua/content/images/43/44114281189419_+d056d9a6ba.jpeg",
+"approved_sha256": "0d18042d01bb49148f3784777c0f8afbdd757a6c59f3a3a4ef931ee464ced327"
+},
+{
+"key": "00000121853-d77ef55d0d6e",
+"merchant_id": "00000121853",
+"mpn": "64491952",
+"product_url": "https://avtomoda.com.ua/mercedes-a-slass-w177-2018-verkhniaia-okantovka-okon-4-sht/",
+"source_url": "https://avtomoda.com.ua/content/images/18/98580248072022_+75682d0718.jpeg",
+"approved_sha256": "e3ba500be1e723a3e7d2b58790bf5ab3d738f9c4d028b8782af32c3fbebfa631"
+},
+{
+"key": "00000121854-ee507ebe7d8c",
+"merchant_id": "00000121854",
+"mpn": "64491953",
+"product_url": "https://avtomoda.com.ua/mercedes-a-slass-w177-2018-nakladky-na-dvernye-stoiky-6-sht/",
+"source_url": "https://avtomoda.com.ua/content/images/19/29094930074934_+737311e5dc.jpeg",
+"approved_sha256": "65e4f3c4163e915e59bbd1230d4d9a00cd7d11e7dcd952070b19526e471a6ac8"
+},
+{
+"key": "00000121980-9f23f86008a3",
+"merchant_id": "00000121980",
+"mpn": "DD65060",
+"product_url": "https://avtomoda.com.ua/toyota-land-cruiser-prado-150-2018-planka-nad-nomerom-khrom-planka/",
+"source_url": "https://avtomoda.com.ua/content/images/28/toyota-land-cruiser-prado-150-2018-planka-nad-nomerom-khrom-planka-83980598168827_+8f4e830e26.png",
+"approved_sha256": "6ec0e2bcd4d28f02e90a5b0a0c5ac841f0fa599b3ab9af22e42b6b4a24503698"
+},
+{
+"key": "00000121983-ecc6085c503b",
+"merchant_id": "00000121983",
+"mpn": "DD65060",
+"product_url": "https://avtomoda.com.ua/toyota-land-cruiser-prado-150-2018-khrom-planka-nad-nomerom-tolko-verkhniaia/",
+"source_url": "https://avtomoda.com.ua/content/images/49/63273582898641_+096fc8ae0a.png",
+"approved_sha256": "6ec0e2bcd4d28f02e90a5b0a0c5ac841f0fa599b3ab9af22e42b6b4a24503698"
+},
+{
+"key": "00000131607-4b5ac6f2b696",
+"merchant_id": "00000131607",
+"mpn": "VKBA6696",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-120x70x43-zakrytyi-dvukhriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/11/pidshypnyk-kulkovyi-120x70x43-zakrytyi-dvukhriadnyi-dlia-stupytsi-70346936442800_+510ac9a017.png",
+"approved_sha256": "080e723aa76b2f2b97b788c1d4a9212f8aacdbdaa59ea548c91cd28cdca378d2"
+},
+{
+"key": "00000131738-aa029d2f7e21",
+"merchant_id": "00000131738",
+"mpn": "140569",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-52x17x21-radialnyi-zakrytyi-odnoriadnyi-dlia-heneratora/",
+"source_url": "https://avtomoda.com.ua/content/images/39/pidshypnyk-kulkovyi-52x17x21-radialnyi-zakrytyi-odnoriadnyi-dlia-heneratora-81495243619681_+59651f96f4.png",
+"approved_sha256": "8545e880f0b1597efd85d18c9fb5d460c94ba7869a7bd57e9cceab26c118fd95"
+},
+{
+"key": "00000131748-f7e36e1b684d",
+"merchant_id": "00000131748",
+"mpn": "H2C002BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-52x25x37-zakrytyi-odnoriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/43/pidshypnyk-kulkovyi-52x25x37-zakrytyi-odnoriadnyi-dlia-stupytsi-94816898840650_+b5d96af304.png",
+"approved_sha256": "ca9b6a137576bcdeb99902104ec585f131b203e78f584903f8edaf4ad2efdbd8"
+},
+{
+"key": "00000131756-81758e05d143",
+"merchant_id": "00000131756",
+"mpn": "H2G024BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-53x29x37-zakrytyi-odnoriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/46/pidshypnyk-kulkovyi-53x29x37-zakrytyi-odnoriadnyi-dlia-stupytsi-37521431192993_+a562cbd2e3.png",
+"approved_sha256": "cc53baa6d6847f93102a8e003d74e456111c08ef940e45a34ba492dbc23b9427"
+},
+{
+"key": "00000131759-8c3bbcf9171c",
+"merchant_id": "00000131759",
+"mpn": "VKBA3639",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-55x25x45-zakrytyi-dvukhriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/48/pidshypnyk-kulkovyi-55x25x45-zakrytyi-dvukhriadnyi-dlia-stupytsi-82920698033605_+7cbf6cedd7.png",
+"approved_sha256": "ce6a6d69c620e4ef602dd7b5e967942faa2bf981681f6d1eaddb9a8c15c606af"
+},
+{
+"key": "00000131774-74608715b676",
+"merchant_id": "00000131774",
+"mpn": "VKBA559",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-60x30x37-zakrytyi-dvukhriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/4/pidshypnyk-kulkovyi-60x30x37-zakrytyi-dvukhriadnyi-dlia-stupytsi-96384872832792_+70c8e5a142.png",
+"approved_sha256": "0e045a17a148ca068c28f9770ab1218201a9071433e6ab0704907229dd256432"
+},
+{
+"key": "00000131797-d2d02f46f34b",
+"merchant_id": "00000131797",
+"mpn": "H10080BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-64x34x37-zakrytyi-odnoriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/12/pidshypnyk-kulkovyi-64x34x37-zakrytyi-odnoriadnyi-dlia-stupytsi-21819881086574_+66d2b3265a.png",
+"approved_sha256": "207807180c6032c181e10b1063eb64a77d0a5a80c16eef4547def6950ca323d3"
+},
+{
+"key": "00000131799-34584572396e",
+"merchant_id": "00000131799",
+"mpn": "VKBA6966",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-64x35x37-zakrytyi-dvukhriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/13/pidshypnyk-kulkovyi-64x35x37-zakrytyi-dvukhriadnyi-dlia-stupytsi-58054645670485_+4d30beee69.png",
+"approved_sha256": "c47caec7a5c9e0129b935d9bbee5e0a9b805c3f4202ed02c1b4bca7500d6e1f4"
+},
+{
+"key": "00000131800-c76bb37894c9",
+"merchant_id": "00000131800",
+"mpn": "H16005BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-64x35x37-zakrytyi-odnoriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/14/pidshypnyk-kulkovyi-64x35x37-zakrytyi-odnoriadnyi-dlia-stupytsi-12817367806371_+ca88610f1d.png",
+"approved_sha256": "1efcb0744a46934c2f09a432e2170e3e1f0c0a8da8f973e459c81ec5f07364c1"
+},
+{
+"key": "00000131809-9612a10cebdf",
+"merchant_id": "00000131809",
+"mpn": "VKBA3915",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-67x32x40-zakrytyi-dvukhriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/16/pidshypnyk-kulkovyi-67x32x40-zakrytyi-dvukhriadnyi-dlia-stupytsi-59367778398443_+106e3fc9a5.png",
+"approved_sha256": "4787032f31d6d14bb6e1e9f8bb88f144f3782cad2f837f51989ff9e055111567"
+},
+{
+"key": "00000131827-fbbe259991d9",
+"merchant_id": "00000131827",
+"mpn": "H25047BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-70x40x43-zakrytyi-dvukhriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/22/pidshypnyk-kulkovyi-70x40x43-zakrytyi-dvukhriadnyi-dlia-stupytsi-97109820521898_+f7f98e522e.png",
+"approved_sha256": "5847c711cd2b5709afca1aeebed7e7ed6f1d99072d61887470408618bf98fb58"
+},
+{
+"key": "00000131838-38192110f8c0",
+"merchant_id": "00000131838",
+"mpn": "DAC3872W-8CS81",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-72x38x36-vidkrytyi-dvukhriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/43/pidshypnyk-kulkovyi-72x38x36-vidkrytyi-dvukhriadnyi-dlia-stupytsi-84005150959770_+3e23cee466.png",
+"approved_sha256": "6b03a5bd89a80fc0857bd6fb8d1a850bcb195625dc05992e50244fc5d795fb2e"
+},
+{
+"key": "00000131839-3fefb36cfea9",
+"merchant_id": "00000131839",
+"mpn": "H14005BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-72x38x40-zakrytyi-odnoriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/28/pidshypnyk-kulkovyi-72x38x40-zakrytyi-odnoriadnyi-dlia-stupytsi-88604312333655_+82ced5b587.png",
+"approved_sha256": "0b8c46770b1ecd7e59b119445e3c59e083e20019dbd3412e8b9fed3fe4e051b8"
+},
+{
+"key": "00000131843-01e017ef82c7",
+"merchant_id": "00000131843",
+"mpn": "H17005BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-72x42x38-zakrytyi-odnoriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/30/pidshypnyk-kulkovyi-72x42x38-zakrytyi-odnoriadnyi-dlia-stupytsi-80408926497473_+2c605c4b20.png",
+"approved_sha256": "7c4ad6ea0c3ef8a331e65f1ca39f05367ece1f6e57bc9ea53e579b4379d9b6af"
+},
+{
+"key": "00000131846-f1a0d39d34a1",
+"merchant_id": "00000131846",
+"mpn": "H12002BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-74x38x36-vidkrytyi-dvukhriadnyi-dlia-stupytsi/100481/",
+"source_url": "https://avtomoda.com.ua/content/images/32/pidshypnyk-kulkovyi-74x38x36-vidkrytyi-dvukhriadnyi-dlia-stupytsi100481-94003872914695_+2adfb58d5d.png",
+"approved_sha256": "5b6544d4fd4d488de1eaa2a86151166f43b73e1c6482e3a63833af298995ddd6"
+},
+{
+"key": "00000131848-bec2c36f997d",
+"merchant_id": "00000131848",
+"mpn": "H15008BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-74x40x36-vidkrytyi-odnoriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/34/pidshypnyk-kulkovyi-74x40x36-vidkrytyi-odnoriadnyi-dlia-stupytsi-26616159040953_+320eed8265.png",
+"approved_sha256": "c1b8fe9c64dc814e71d466da0dc3d4e5ecdd1862d78568bb6950c94a0cdc07e5"
+},
+{
+"key": "00000131851-92093dd4ff38",
+"merchant_id": "00000131851",
+"mpn": "H12049BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-74x40x42-zakrytyi-odnoriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/36/pidshypnyk-kulkovyi-74x40x42-zakrytyi-odnoriadnyi-dlia-stupytsi-59931602293097_+4cebfa74f7.png",
+"approved_sha256": "615aa2a9a29b94376b6ac522ea2de5fb0a82745c1452feba8219a458ab6c17cc"
+},
+{
+"key": "00000131853-94d6d0fb69e5",
+"merchant_id": "00000131853",
+"mpn": "VKBA613",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-7510x42x37-zakrytyi-odnoriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/37/pidshypnyk-kulkovyi-7510x42x37-zakrytyi-odnoriadnyi-dlia-stupytsi-43752098552468_+c5bd4e483c.png",
+"approved_sha256": "3f86a813ebe2e1d0a05ec80c9793275ba2053651cb68c25945e5832dc9118574"
+},
+{
+"key": "00000131858-d3a5f8639561",
+"merchant_id": "00000131858",
+"mpn": "H1G035BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-75x40x37-zakrytyi-dvukhriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/38/pidshypnyk-kulkovyi-75x40x37-zakrytyi-dvukhriadnyi-dlia-stupytsi-21600242357554_+b07382dcaf.png",
+"approved_sha256": "83a0e4ce3205d6e97b18e3e3eae2145c853e38390c894e56712316dc65677582"
+},
+{
+"key": "00000131861-c2e9c6fecb9c",
+"merchant_id": "00000131861",
+"mpn": "H2C022BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-75x42x60-zakrytyi-dvukhriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/40/pidshypnyk-kulkovyi-75x42x60-zakrytyi-dvukhriadnyi-dlia-stupytsi-80855098152265_+a4cb1b7d40.png",
+"approved_sha256": "365e3cc6e7499f5725c98f70b23dcc075bf70461dad1b2379dbfc0c681e2328c"
+},
+{
+"key": "00000131865-da5b1265cfbd",
+"merchant_id": "00000131865",
+"mpn": "H11016BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-76x42x38-vidkrytyi-odnoriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/41/pidshypnyk-kulkovyi-76x42x38-vidkrytyi-odnoriadnyi-dlia-stupytsi-16245948433906_+48e2e8b80d.png",
+"approved_sha256": "5c013e3e7f3ed229d419163b6f2a9e93640a9da9fa40b133bed1efcd0834f51e"
+},
+{
+"key": "00000131866-feeb247b407d",
+"merchant_id": "00000131866",
+"mpn": "H10319BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-76x42x39-zakrytyi-odnoriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/42/pidshypnyk-kulkovyi-76x42x39-zakrytyi-odnoriadnyi-dlia-stupytsi-59913643786748_+d62cd42cab.png",
+"approved_sha256": "2b5a505ad1e342e3325eaabd57e0bb3ccfe4af7cf3bee306b4c78648aa33b2f2"
+},
+{
+"key": "00000131867-4ba782bf95af",
+"merchant_id": "00000131867",
+"mpn": "H2R037BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-77x42x39-zakrytyi-dvukhriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/43/pidshypnyk-kulkovyi-77x42x39-zakrytyi-dvukhriadnyi-dlia-stupytsi-75764087845409_+24c2b26a85.png",
+"approved_sha256": "d2fb9f4265e73c72b90029576d5b5b960bfa5b7cf0e5bcd4eba668f35a97f18f"
+},
+{
+"key": "00000131868-c93a58593e0c",
+"merchant_id": "00000131868",
+"mpn": "H10316BTA",
+"product_url": "https://avtomoda.com.ua/pidshypnyk-kulkovyi-78x42x40-zakrytyi-odnoriadnyi-dlia-stupytsi/",
+"source_url": "https://avtomoda.com.ua/content/images/44/pidshypnyk-kulkovyi-78x42x40-zakrytyi-odnoriadnyi-dlia-stupytsi-13593943131403_+832598fa37.png",
+"approved_sha256": "0b6d125726345839df6a1c58676fbcdb03796a9893c17f1358183871664ad3d5"
+},
+{
+"key": "00000132595-16a9c570b05c",
+"merchant_id": "00000132595",
+"mpn": "KD53-50-7J1A",
+"product_url": "https://avtomoda.com.ua/moldynh-reshetky-radyatora-mazda-cx-5-2012-2015-nyzhnyi-khrom/",
+"source_url": "https://avtomoda.com.ua/content/images/40/moldynh-reshetky-radyatora-mazda-cx-5-2012-2015-nyzhnyi-khrom-41984171671710_+20dd790596.png",
+"approved_sha256": "6d4ae230904d30d039168c6145e44663ffdc74f8f31bf22cf51e68ed6e769d68"
+},
+{
+"key": "00000134889-87406024b263",
+"merchant_id": "00000134889",
+"mpn": "8528047010",
+"product_url": "https://avtomoda.com.ua/nasos-omyvacha-far-toyota-lexus/",
+"source_url": "https://avtomoda.com.ua/content/images/45/nasos-omyvacha-far-toyota-lexus-92625851506822_+2e5962da52.png",
+"approved_sha256": "d2c06a72f66490ed256f22bf41fe942a9fbadd96415c91dbaabbedfc66bf5544"
+},
+{
+"key": "00000150171-4efa0caf2ed9",
+"merchant_id": "00000150171",
+"mpn": "22282AP",
+"product_url": "https://avtomoda.com.ua/rulova-tiaha-renault-koleos-ii-2016-clio-iv-hb-12-19-praliv/",
+"source_url": "https://avtomoda.com.ua/content/images/31/46028290469244_+ea8f16dcfd.png",
+"approved_sha256": "19f3ffa733794c67a42a4d1400bc663aaa520b2498db4f09f7d79f4d11f29e79"
+},
+{
+"key": "00000168024-adffb81fd430",
+"merchant_id": "00000168024",
+"mpn": "64597091",
+"product_url": "https://avtomoda.com.ua/nissan-qashqai-2014-nakladky-na-porohy-sport-4-sht/",
+"source_url": "https://avtomoda.com.ua/content/images/44/nissan-qashqai-2014-nakladky-na-porohy-sport-4-sht-21773625422286_+478f69956f.jpg",
+"approved_sha256": "3e3f618d2d6478b476d6db9ede9da1416456b6d021e67af95d347f5bc40c1804"
+}
+]
