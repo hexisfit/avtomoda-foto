@@ -1,0 +1,586 @@
+[
+{
+"key": "00000004344-b16bfb0a16b4",
+"merchant_id": "00000004344",
+"mpn": "922011G600",
+"product_url": "https://avtomoda.com.ua/protivotumannye-fary/79381/",
+"source_url": "https://avtomoda.com.ua/content/images/32/34128619641196_+2d18f3f803.jpeg",
+"approved_sha256": "7b54932ae1f4a606f151abb06dd8581e4b259c5bd1a91af60591f43e20acac45"
+},
+{
+"key": "00000004476-2724443a3f99",
+"merchant_id": "00000004476",
+"mpn": "92201-2K500",
+"product_url": "https://avtomoda.com.ua/protivotumannye-fary/79380/",
+"source_url": "https://avtomoda.com.ua/content/images/31/63250825101593_+642afc4631.jpeg",
+"approved_sha256": "2eb8a42d55c18d6f998f1e87e4e17c085afb7c9b6daef4bb4602911e826dfcfb"
+},
+{
+"key": "00000022232-6cf81f63cfe3",
+"merchant_id": "00000022232",
+"mpn": "221-2016R-UQ",
+"product_url": "https://avtomoda.com.ua/protivotumannye-fary/79030/",
+"source_url": "https://avtomoda.com.ua/content/images/31/16757660686082_+c2364c7766.jpeg",
+"approved_sha256": "23330fce7f21b5ec76a0003d87d6fd3b54a7ec19a590cd46c630574ebaec4d35"
+},
+{
+"key": "00000023233-2759d65e34d1",
+"merchant_id": "00000023233",
+"mpn": "212-1682R-AE",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/82073/",
+"source_url": "https://avtomoda.com.ua/content/images/24/48619806884654_+cd64690cdf.jpeg",
+"approved_sha256": "ea9e93e394ebd16c3ba86212e8c71423d103d6d28c1e192f6e04da9e67e476f7"
+},
+{
+"key": "00000023299-cc7f7ac91e4f",
+"merchant_id": "00000023299",
+"mpn": "GPTL06",
+"product_url": "https://avtomoda.com.ua/protivotumannye-fary/78983/",
+"source_url": "https://avtomoda.com.ua/content/images/34/42965288885759_+e7211b597b.jpeg",
+"approved_sha256": "d598ae255371d80a29701650991f133d5c3ccf83bfb750ea9389949816704a44"
+},
+{
+"key": "00000023339-f5ed44032db7",
+"merchant_id": "00000023339",
+"mpn": "AVFI08C",
+"product_url": "https://avtomoda.com.ua/protivotumannye-fary/79010/",
+"source_url": "https://avtomoda.com.ua/content/images/11/11299169681801_+ca8fbfebd4.jpeg",
+"approved_sha256": "2262847b830ddb4a8b841677a68c96ed4439cde4cd030961626c56d1aac8a79d"
+},
+{
+"key": "00000047227-cb0e90bbc2d9",
+"merchant_id": "00000047227",
+"mpn": "7P6945702F",
+"product_url": "https://avtomoda.com.ua/protivotumannye-fary/79543/",
+"source_url": "https://avtomoda.com.ua/content/images/44/40920054211725_+3426e8ddf2.jpeg",
+"approved_sha256": "91a2c855549c84a854a15097f55f5530fc932ab5432b37a11d6f30cd93df8e9a"
+},
+{
+"key": "00000064826-b9ed24481116",
+"merchant_id": "00000064826",
+"mpn": "444-2001L-UE",
+"product_url": "https://avtomoda.com.ua/protivotumannye-fary/79235/",
+"source_url": "https://avtomoda.com.ua/content/images/36/31022871303236_+27f31d6867.jpeg",
+"approved_sha256": "7357486fb37b3e5e66642654850cf7441237cb93f97b98706ee7e9e2140b6d3a"
+},
+{
+"key": "00000093765-16c2f1550a85",
+"merchant_id": "00000093765",
+"mpn": "1K0949102",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/82100/",
+"source_url": "https://avtomoda.com.ua/content/images/1/88329787988004_+e300bea672.jpg",
+"approved_sha256": "35a0b875ad181ff8c57ebf028fd75b0f1359f950084dd4126c5761c4502dbff5"
+},
+{
+"key": "00000093789-9a6f74f63586",
+"merchant_id": "00000093789",
+"mpn": "8K0949101E",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/82202/",
+"source_url": "https://avtomoda.com.ua/content/images/3/94942597034244_+b5ca23c5f4.png",
+"approved_sha256": "780ebea9289ad9ff507a8dd521bbb22b86a1c5b9df91da9debe2faa704e13d76"
+},
+{
+"key": "00000093848-c4df6a2f20ea",
+"merchant_id": "00000093848",
+"mpn": "185037M31",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/82113/",
+"source_url": "https://avtomoda.com.ua/content/images/14/35623136355798_+d68d948642.png",
+"approved_sha256": "8f8ab1aceae8c352e5a4324394620b5b6b84773b7ac1dcaa74cba5fd5624e764"
+},
+{
+"key": "00000094303-50304eeda591",
+"merchant_id": "00000094303",
+"mpn": "344-1602L-AE",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/82221/",
+"source_url": "https://avtomoda.com.ua/content/images/22/64064950456432_+891b852e02.jpeg",
+"approved_sha256": "e134b8b9e06c0ee4636133e0b8b8482fdfabee8bbc2789f2be8038800ea8419a"
+},
+{
+"key": "00000094420-f322fce36704",
+"merchant_id": "00000094420",
+"mpn": "212-1409PXA-VCC",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/82435/",
+"source_url": "https://avtomoda.com.ua/content/images/36/57263686522831_+0bf472b7ca.jpeg",
+"approved_sha256": "c7d92108db87235fddd43423d16ff918cee12ee9e93d59a467881c3e007e0571"
+},
+{
+"key": "00000094510-3b86cde1f226",
+"merchant_id": "00000094510",
+"mpn": "215-1673R-UE",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/82251/",
+"source_url": "https://avtomoda.com.ua/content/images/2/84147248291868_+e7a3c3de4b.jpeg",
+"approved_sha256": "ab05d2dc9ac4ee18c28c3b0e7152e5bde1d3f65e9a0bb0e01f28a53bd5a8a49e"
+},
+{
+"key": "00000094512-f2e14664ee3b",
+"merchant_id": "00000094512",
+"mpn": "551-1608R-UE-Y",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/82276/",
+"source_url": "https://avtomoda.com.ua/content/images/27/75939145535917_+bb870fc8d8.jpeg",
+"approved_sha256": "3e64d31b32eddb3b7eeba4b656c9f6c43f1afcf2a4ce0cdf7c6b8915beddb440"
+},
+{
+"key": "00000094600-d3399f4e4e68",
+"merchant_id": "00000094600",
+"mpn": "212-1661L-AE",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/82425/",
+"source_url": "https://avtomoda.com.ua/content/images/26/83294458352594_+52ee28d289.jpeg",
+"approved_sha256": "049ffe9b445f09964269a4fe9a165c28f949336cd208d3a72372542525f8055c"
+},
+{
+"key": "00000094608-b189cae9e90d",
+"merchant_id": "00000094608",
+"mpn": "312-1646R-AS",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/81709/",
+"source_url": "https://avtomoda.com.ua/content/images/10/82814648651074_+1fd0bad09b.jpeg",
+"approved_sha256": "df04992884ac1e721dec958d21546d4ce22df9952666605f8f0b722048524f91"
+},
+{
+"key": "00000094932-ffffbd82550d",
+"merchant_id": "00000094932",
+"mpn": "261653175R",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/81873/",
+"source_url": "https://avtomoda.com.ua/content/images/24/31210710796116_+8082f23bec.jpeg",
+"approved_sha256": "f08bcfcec9a12ea28e2480e31946c9cb8f4f29ee0a99b4ee2410515b4051e7b6"
+},
+{
+"key": "00000094933-1a429c97f6c4",
+"merchant_id": "00000094933",
+"mpn": "261600977R",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/81879/",
+"source_url": "https://avtomoda.com.ua/content/images/30/14899956426911_+095c1c0ec8.jpeg",
+"approved_sha256": "ca0acc79ad8c3cb004ff871a5fd2a67cb549a3aeace369c68efa9aa541cc79fd"
+},
+{
+"key": "00000094934-261e50cd8f24",
+"merchant_id": "00000094934",
+"mpn": "222-1611L-UE",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/81833/",
+"source_url": "https://avtomoda.com.ua/content/images/34/23053033983689_+c9664f13d0.png",
+"approved_sha256": "a9b5cf97f5dfc55ff6d1f03883ffa1255397cedb2317b23bc2251e6a75ab1bf2"
+},
+{
+"key": "00000095439-04c8dec16de9",
+"merchant_id": "00000095439",
+"mpn": "491597302",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/81932/",
+"source_url": "https://avtomoda.com.ua/content/images/33/96337787610863_+79d921b8c3.png",
+"approved_sha256": "0f89bfb02c7ece345cca4d39df23a55d901a89448e338b924563bb474efc8980"
+},
+{
+"key": "00000095441-d6d7a5997b1d",
+"merchant_id": "00000095441",
+"mpn": "491597402",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/81928/",
+"source_url": "https://avtomoda.com.ua/content/images/29/62182456849664_+436ebd5ebc.png",
+"approved_sha256": "f8d49874c6a516c7fa9e8b9f897df7138ff9262b90c7b372ced1e717cf5aacbb"
+},
+{
+"key": "00000095633-a1784d21a876",
+"merchant_id": "00000095633",
+"mpn": "446-1603L-UQ",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/81933/",
+"source_url": "https://avtomoda.com.ua/content/images/34/53556109546698_+53b3cb5e87.jpeg",
+"approved_sha256": "1694892e859dd9f062c77f060fc304ab34395914a8a48d443624cecc029f26ad"
+},
+{
+"key": "00000096703-7288d8ca19ab",
+"merchant_id": "00000096703",
+"mpn": "87624-3S100",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/81973/",
+"source_url": "https://avtomoda.com.ua/content/images/24/62344244723022_+0a8657348a.jpeg",
+"approved_sha256": "b435c0e0434df97f58061a461a14b22018c3e5091f37d7ddc89382c015505849"
+},
+{
+"key": "00000098720-48212bc3ebcd",
+"merchant_id": "00000098720",
+"mpn": "87624-3X000",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/82005/",
+"source_url": "https://avtomoda.com.ua/content/images/6/20409924133145_+b31a87b25b.jpeg",
+"approved_sha256": "4f0b7563556034468fe680f5a69a505fbc31b20b9cd8d2a0ee62bf2bb9701645"
+},
+{
+"key": "00000104649-cba3b80d1814",
+"merchant_id": "00000104649",
+"mpn": "5N0949101B",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/82065/",
+"source_url": "https://avtomoda.com.ua/content/images/16/54673274880123_+72f19285dd.jpeg",
+"approved_sha256": "755dc31ded0f606c46e7d03d942b2afc971c269fa69e319e87c42b33a1bcf734"
+},
+{
+"key": "00000104650-dfd6b59623f2",
+"merchant_id": "00000104650",
+"mpn": "5N0949102B",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/82066/",
+"source_url": "https://avtomoda.com.ua/content/images/17/66901278051471_+ff76437f5d.jpeg",
+"approved_sha256": "e3c57698d45c3bb6eb9380232063a787b50c81c25dc8f1ded9b467915445d90b"
+},
+{
+"key": "00000110595-476401ef3f4f",
+"merchant_id": "00000110595",
+"mpn": "81740-52050",
+"product_url": "https://avtomoda.com.ua/ukazateli-povorota/1007/82084/",
+"source_url": "https://avtomoda.com.ua/content/images/35/23093376959321_+8663b4b9df.jpeg",
+"approved_sha256": "d8c7b51ca93f959144ea4f0b8b49cbdd3770d2e8083cc7e3760cb4f7208fa9ed"
+},
+{
+"key": "00000113563-733832d0a6cc",
+"merchant_id": "00000113563",
+"mpn": "8V0949101",
+"product_url": "https://avtomoda.com.ua/ukazatel-povorota-audi-a3-8v-12-20-levyi-v-zerkale/",
+"source_url": "https://avtomoda.com.ua/content/images/45/78129419708706_+9db3a71e56.jpeg",
+"approved_sha256": "9c603917f14ddad743859bd0cf69f3f7c1c2593702bafe1b27c76177bcb3702e"
+},
+{
+"key": "00000122955-078045f2cec2",
+"merchant_id": "00000122955",
+"mpn": "51129802115",
+"product_url": "https://avtomoda.com.ua/kreplenye-zadn.-bampera-mini-countryman-r60-10-16-levoe/",
+"source_url": "https://avtomoda.com.ua/content/images/17/34041627134932_+9c26aafe86.jpg",
+"approved_sha256": "3d98d0a3e881a7498ac1b6adc8720f29e2b64881a06360030b9bf44119c76448"
+},
+{
+"key": "00000122956-ca19d22fb540",
+"merchant_id": "00000122956",
+"mpn": "51129802116",
+"product_url": "https://avtomoda.com.ua/kreplenye-zadn.-bampera-mini-countryman-r60-10-16-pravoe/",
+"source_url": "https://avtomoda.com.ua/content/images/18/68641445575431_+3f2a8d144b.jpg",
+"approved_sha256": "76cd25c22c0dddd0187ec383e90300d3a3fe67b9f4c954cf9a305605e84788f0"
+},
+{
+"key": "00000125018-cca6a8baea5e",
+"merchant_id": "00000125018",
+"mpn": "187016207",
+"product_url": "https://avtomoda.com.ua/kreplenye-balky-toyota-auris-avensis-corolla-10-12-levoe-pod-radyator/",
+"source_url": "https://avtomoda.com.ua/content/images/15/34904696276702_+915fea3c27.jpeg",
+"approved_sha256": "9528b8fd2af0577885a6bf0b4d148620d46b4f132fd7962037618192c650c7ac"
+},
+{
+"key": "00000125019-9c34db46a45f",
+"merchant_id": "00000125019",
+"mpn": "187016208",
+"product_url": "https://avtomoda.com.ua/kreplenye-balky-toyota-auris-avensis-corolla-10-12-pravoe-pod-radyator/",
+"source_url": "https://avtomoda.com.ua/content/images/16/92565532693889_+58c268ad01.jpeg",
+"approved_sha256": "dcd2ad17ac72cda7884f8d6193809c18f2bcdbff9a024da65c68f2d70d05b22c"
+},
+{
+"key": "00000125046-de4eb9d4286c",
+"merchant_id": "00000125046",
+"mpn": "185037969",
+"product_url": "https://avtomoda.com.ua/kreplenye-zadn.-bampera-nissan-rogue-x-trail-t31-2011-2014-sredn./",
+"source_url": "https://avtomoda.com.ua/content/images/42/76921305286990_+1500bbc225.jpg",
+"approved_sha256": "3b2b599f2dbf6002bd491bd8dc7752a0f66e4d7ba793e494dce575085291ec86"
+},
+{
+"key": "00000125047-df566dabc36b",
+"merchant_id": "00000125047",
+"mpn": "185074961",
+"product_url": "https://avtomoda.com.ua/kreplenye-zadn.-bampera-nissan-sentra-19-levoe/",
+"source_url": "https://avtomoda.com.ua/content/images/43/52954191239130_+459f5f542b.jpeg",
+"approved_sha256": "ab979adf55228be399d3537c44f652b4dd7613815e7939d4ca9c4ec8c56e20c9"
+},
+{
+"key": "00000125048-5e38c4377ea6",
+"merchant_id": "00000125048",
+"mpn": "185074962",
+"product_url": "https://avtomoda.com.ua/kreplenye-zadn.-bampera-nissan-sentra-19-pravoe/",
+"source_url": "https://avtomoda.com.ua/content/images/44/74471331505782_+16a866b03a.jpeg",
+"approved_sha256": "967e3fdddb27942c62985a97199931092b023de3e1e419975def356bcef560fe"
+},
+{
+"key": "00000125085-30e2972fefd6",
+"merchant_id": "00000125085",
+"mpn": "181420947",
+"product_url": "https://avtomoda.com.ua/kreplenye-napravliaiushchei-bamper-peredn.-bmw-5-f10-f11-13-16-levoe-aliumynyi/",
+"source_url": "https://avtomoda.com.ua/content/images/29/11490244971433_+cb795fcec6.jpeg",
+"approved_sha256": "4e4b3b68569a8019f261c6c9fa9fbb76429dffcaae97a88be90cca2f505e598e"
+},
+{
+"key": "00000125104-44da7f7a897b",
+"merchant_id": "00000125104",
+"mpn": "181720212",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-bampera-chevrolet-cruze-15-levoepravoe-stal/",
+"source_url": "https://avtomoda.com.ua/content/images/42/54781830175548_+f20a6670b7.jpeg",
+"approved_sha256": "ee39eb113e2065b72de1d52c28f70b9d4e1b94eda8574c48cecb0305e61b4046"
+},
+{
+"key": "00000125119-56e1a7fa3335",
+"merchant_id": "00000125119",
+"mpn": "185101930",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-bampera-gmc-terrain-17-sredn./",
+"source_url": "https://avtomoda.com.ua/content/images/5/17943641889504_+4c9e94ed1c.jpeg",
+"approved_sha256": "397c9956e8c37eb32f59d5065b8f896eb17b0f3b0508baee174320a721f556c2"
+},
+{
+"key": "00000125133-78bf3606ddb3",
+"merchant_id": "00000125133",
+"mpn": "183310933",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-bampera-infiniti-q50-14-levoe-bamper-krylo/",
+"source_url": "https://avtomoda.com.ua/content/images/17/36720112364888_+15ce09f2b4.jpeg",
+"approved_sha256": "b2b86f05626dbdacfdc2f9877c5099906c8307dfcc31d375fa54c5bf38b15eab"
+},
+{
+"key": "00000125134-c6706572f7c5",
+"merchant_id": "00000125134",
+"mpn": "183813933",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-bampera-jeep-cherokee-18-levoe-tsentralnyi/",
+"source_url": "https://avtomoda.com.ua/content/images/15/95142507838748_+966fb6d273.jpeg",
+"approved_sha256": "7df468cd339c76a831668e9bd49a9eb19626d2b16d0ca6b03946c0bffe9629ed"
+},
+{
+"key": "00000125156-5d250d434475",
+"merchant_id": "00000125156",
+"mpn": "185222933",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-bampera-opel-corsa-e-14-19-levoe-vnutrennyi/",
+"source_url": "https://avtomoda.com.ua/content/images/38/24124098597690_+b6ba8a02c2.jpeg",
+"approved_sha256": "8ee5010262e535580959305a2c1509b5adc46db044921387a9f4f8d1355384e5"
+},
+{
+"key": "00000125165-d82728b911cb",
+"merchant_id": "00000125165",
+"mpn": "185502933",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-bampera-porsche-cayenne-10-15-levoe-vneshnyi-verkhnyi-plastmas./",
+"source_url": "https://avtomoda.com.ua/content/images/40/31414646072286_+d9568af4d9.png",
+"approved_sha256": "c0b2f49c7799f9171cf2e654ffd7dd6f2e68740b8fcbd4caa9c8447c41fe4691"
+},
+{
+"key": "00000125168-80ddf5a5b385",
+"merchant_id": "00000125168",
+"mpn": "185502934",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-bampera-porsche-cayenne-15-17-pravoe-vneshnyi-verkhnyi-plastmas./",
+"source_url": "https://avtomoda.com.ua/content/images/47/37183883460792_+2925d60b1a.jpeg",
+"approved_sha256": "5f8056587d94bfc3a6ae147162b0c7058a94c88b9e7664b939871dce68605b37"
+},
+{
+"key": "00000125181-c275d9187f3a",
+"merchant_id": "00000125181",
+"mpn": "187429933",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-bampera-volkswagen-touareg-14-18-levoe-nyzhnyi/",
+"source_url": "https://avtomoda.com.ua/content/images/9/58361092429527_+a229caa156.jpeg",
+"approved_sha256": "8c0cf0b063bef79322b3b9ac7bcc4a31d57038d4cf2394f313dee112eabbbacf"
+},
+{
+"key": "00000125192-bba9436b6c20",
+"merchant_id": "00000125192",
+"mpn": "183227960",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-bampera-vnutrennyi-hyundai-accent-iv-solaris-11-18-levoepravoe/",
+"source_url": "https://avtomoda.com.ua/content/images/20/75261681846546_+70ef449096.jpeg",
+"approved_sha256": "ed1a95e27888569803af7ac398983c3edefcda2d28f6432e8e3638ac0c7ba736"
+},
+{
+"key": "00000125200-a3766b70166f",
+"merchant_id": "00000125200",
+"mpn": "181226936",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-kryla-audi-a8-10-17-d4-pravoe-malyi-stal/",
+"source_url": "https://avtomoda.com.ua/content/images/27/94154936552520_+3dfc74a2e4.jpeg",
+"approved_sha256": "e51ab643dadbb28758ee3d46284bf6018d12b1e5649d7f0d633fece0cc1ed0d0"
+},
+{
+"key": "00000125210-b7e61ebef1f4",
+"merchant_id": "00000125210",
+"mpn": "181425332",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-kryla-bmw-x6-f16-14-19-pravoe-plastmas./",
+"source_url": "https://avtomoda.com.ua/content/images/32/90109516128643_+b894605f7a.jpeg",
+"approved_sha256": "6f08c075b28c053b5ab6ffa9922d42a9cda7806f88ce36324a91e61517b58513"
+},
+{
+"key": "00000125225-760a50300780",
+"merchant_id": "00000125225",
+"mpn": "188157331",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-kryla-lexus-rx-20-levoe-stal/",
+"source_url": "https://avtomoda.com.ua/content/images/43/21897433163543_+36267cadea.jpeg",
+"approved_sha256": "50407a790b15dd0774d0fc29beb2788924766b1803c4a79a86dc0e0ca38a7e8e"
+},
+{
+"key": "00000125244-f00ed3329d6d",
+"merchant_id": "00000125244",
+"mpn": "186420332",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-kryla-skoda-octavia-17-20-a7-pravoe-stal/",
+"source_url": "https://avtomoda.com.ua/content/images/17/58350219771722_+84b082bd5a.png",
+"approved_sha256": "e27b09581d3dba9e68ad531de0df2420d79b4bcf164d0dcb02f0c753090d761c"
+},
+{
+"key": "00000125251-8ab36a389ae5",
+"merchant_id": "00000125251",
+"mpn": "187430331",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-kryla-volkswagen-jetta-vi-14-18-levoe-stal/",
+"source_url": "https://avtomoda.com.ua/content/images/10/42532482192942_+065f9bb616.jpeg",
+"approved_sha256": "e3a1e756b978d8196026764b6166a707cef24988cf5c98174af982a124bae54d"
+},
+{
+"key": "00000125261-51e89ecec7a0",
+"merchant_id": "00000125261",
+"mpn": "186407332",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-kryla-pravoe-skoda-octavia-05-09-1z3-1z5-a5-verkhnee-stal/",
+"source_url": "https://avtomoda.com.ua/content/images/20/39225702269230_+3de364d1b8.jpeg",
+"approved_sha256": "06081262ba64658c927253d9f1b5e49eed444d1ae341f21e664b09ea9aa70718"
+},
+{
+"key": "00000125268-30711157f2ff",
+"merchant_id": "00000125268",
+"mpn": "184902990",
+"product_url": "https://avtomoda.com.ua/kreplenye-reshetky-lincoln-mkc-18-radyatora/",
+"source_url": "https://avtomoda.com.ua/content/images/27/83692231581177_+44a903d1cc.jpeg",
+"approved_sha256": "e9e94ef4d3eb68aa259b36484ee205f3ebf18232267eb1f4b19c42800edd8365"
+},
+{
+"key": "00000125288-68c041f78e13",
+"merchant_id": "00000125288",
+"mpn": "181212948",
+"product_url": "https://avtomoda.com.ua/kreplenye-usylytelia-peredn.-bampera-audi-q5-porsche-macan-14-pravoe-aliumynyi/",
+"source_url": "https://avtomoda.com.ua/content/images/13/52175119196047_+30173cd8d5.png",
+"approved_sha256": "038831fe6bbba22542b05d3b85124f11afe768ac7a93ee586cc8269839b99ad5"
+},
+{
+"key": "00000125289-240f3e1371ce",
+"merchant_id": "00000125289",
+"mpn": "187417947",
+"product_url": "https://avtomoda.com.ua/kreplenye-usylytelia-peredn.-bampera-audi-q7-10-15-levoe-nyzhn./",
+"source_url": "https://avtomoda.com.ua/content/images/13/56908888916402_+7be0432e46.jpeg",
+"approved_sha256": "5c268d313c213990875322b20e73a0d1cf8ab10e7e7297064727cb26cc6c21de"
+},
+{
+"key": "00000125301-7cd9158d32ca",
+"merchant_id": "00000125301",
+"mpn": "185063943",
+"product_url": "https://avtomoda.com.ua/kreplenye-usylytelia-peredn.-bampera-nissan-altima-18-levoe/",
+"source_url": "https://avtomoda.com.ua/content/images/3/47456316198449_+5c38eb3a86.jpeg",
+"approved_sha256": "514c7f4b6faee84691477fa319b3aa996930b7d3e03e354ccbb1a860b57335dd"
+},
+{
+"key": "00000125312-5a42b7a05ffb",
+"merchant_id": "00000125312",
+"mpn": "184824946",
+"product_url": "https://avtomoda.com.ua/kreplenye-usylytelia-peredn.-bampera-verkhn.-vneshnyi-mitsubishi-outlander-iii-18-krome-xl-pravoe/",
+"source_url": "https://avtomoda.com.ua/content/images/43/45668752336332_+1c3cdf5db5.png",
+"approved_sha256": "748d538b31bed3bc28cd14a333a4cd4b666d40ed3f891d330e3dc60af27f2e51"
+},
+{
+"key": "00000125316-cde4c1faf01f",
+"merchant_id": "00000125316",
+"mpn": "187057943",
+"product_url": "https://avtomoda.com.ua/kreplenye-usylytelia-peredn.-bampera-verkhnei-toyota-c-hr-16-usa-levoe/",
+"source_url": "https://avtomoda.com.ua/content/images/44/89499141963174_+404ece53f8.jpg",
+"approved_sha256": "524f8faf1db06583ac94553cc9dff6f070898cf57695060eb4dc47e732a6acea"
+},
+{
+"key": "00000125327-84cdee4fea51",
+"merchant_id": "00000125327",
+"mpn": "181239931",
+"product_url": "https://avtomoda.com.ua/kreplenye-fary-audi-q3-18-levoe/",
+"source_url": "https://avtomoda.com.ua/content/images/24/89768072255698_+7fb7a0da57.jpeg",
+"approved_sha256": "64e1e6c4ec183bd42c65fff576298d36971cc5b3f935fb417ba217ee1526935b"
+},
+{
+"key": "00000125378-3c1a26d64d64",
+"merchant_id": "00000125378",
+"mpn": "185428930",
+"product_url": "https://avtomoda.com.ua/napravliaiushchaia-bampera-peredn.-citroen-jumper-fiat-ducato-peugeot-boxer-14/",
+"source_url": "https://avtomoda.com.ua/content/images/13/91268464936288_+7d6cb58db6.jpeg",
+"approved_sha256": "70dd960a6a4d5e828acfb17187992fcff88573b27dcae9f5d3a33615a73c7900"
+},
+{
+"key": "00000125392-76defa0da3db",
+"merchant_id": "00000125392",
+"mpn": "185648934",
+"product_url": "https://avtomoda.com.ua/okuliar-fary-p-tum.-renault-clio-iii-09-12-pravoe/",
+"source_url": "https://avtomoda.com.ua/content/images/18/68274693942253_+100d532c28.png",
+"approved_sha256": "e431217e1dc1906f755316029b93783ffb07a591367dd138ed80abd2f240aee0"
+},
+{
+"key": "00000127397-e22c92ff4858",
+"merchant_id": "00000127397",
+"mpn": "5253505020",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-bamperatoyota-avensis-2003-2008-pravoe/",
+"source_url": "https://avtomoda.com.ua/content/images/41/48897685041808_+9b543ed176.jpg",
+"approved_sha256": "cf77ced224cda67ac1ab50a193bccbd0dfa30623970856305649e0120a579309"
+},
+{
+"key": "00000128177-3949c609e5ca",
+"merchant_id": "00000128177",
+"mpn": "71198-TL0-G00",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-bamperahonda-accord-2008-2012-levoe-vozle-kryla/",
+"source_url": "https://avtomoda.com.ua/content/images/45/22706244257174_+4ccb4d3a5b.jpg",
+"approved_sha256": "3cc2a4b78af763d776366a30f80685dc9c05a17468f40cdbbda57efb151d185d"
+},
+{
+"key": "00000133732-41e7be2f5d16",
+"merchant_id": "00000133732",
+"mpn": "5214633050",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredneho-bampera-lexus-es-05-09-levoe/",
+"source_url": "https://avtomoda.com.ua/content/images/11/kreplenye-peredneho-bampera-lexus-es-05-09-levoe-15076417329249_+5f7d3aec27.jpg",
+"approved_sha256": "0e40a145c768ecc2d05b25467f16da3b77a42846a74e6339bacf29f52293aaeb"
+},
+{
+"key": "00000135716-4aaa96659e56",
+"merchant_id": "00000135716",
+"mpn": "A1698820227",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-bampera-mercedes-a-class-w169-04-12-pravoe/",
+"source_url": "https://avtomoda.com.ua/content/images/32/12702529415618_+c27bcd7c7a.png",
+"approved_sha256": "ef4f6d1465e604cbfe265795178d0a18e080d56404f895647071e35e5ba67862"
+},
+{
+"key": "00000136569-8a1462df11a1",
+"merchant_id": "00000136569",
+"mpn": "80A807284A",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-bampera-audi-q5-17-21-pravoe-bamper-krylo/108067/",
+"source_url": "https://avtomoda.com.ua/content/images/18/75981774006504_+f7b8316fb1.png",
+"approved_sha256": "f55201d2281a8f9da788699de5f2ad9fa55d07f3baa7ddfda1548c2914416941"
+},
+{
+"key": "00000141519-e9d413b1f20c",
+"merchant_id": "00000141519",
+"mpn": "8U0821136",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-kryla-audi-q3-11-18-pravoe-stal/125827/",
+"source_url": "https://avtomoda.com.ua/content/images/28/kreplenye-peredn.-kryla-audi-q3-11-18-pravoe-stal125827-82598405903419_+58ebecdcd2.jpg",
+"approved_sha256": "db8a31c749d63216fc2940bd8641b67d58505196234842704e0778aa90c2067a"
+},
+{
+"key": "00000142319-3ed71b11f7d2",
+"merchant_id": "00000142319",
+"mpn": "A9068890014",
+"product_url": "https://avtomoda.com.ua/kreplenye-peredn.-bampera-mercedes-sprinter-vw-crafter-13-levoe/",
+"source_url": "https://avtomoda.com.ua/content/images/3/53641714140659_+086b306352.png",
+"approved_sha256": "9e49d9693cb4e81b2ba5404ab8239c342a7c862e7e8eafff6cbd614f66faa806"
+},
+{
+"key": "00000154591-568be93a7076",
+"merchant_id": "00000154591",
+"mpn": "189534225",
+"product_url": "https://avtomoda.com.ua/spoiler-bamperavolkswagen-golf-vi-09-12-jetta-sw-09-14-perednyi/",
+"source_url": "https://avtomoda.com.ua/content/images/47/spoiler-bamperavolkswagen-golf-vi-09-12-jetta-sw-09-14-perednyi-84592709666993_+6b0d8d7682.jpg",
+"approved_sha256": "5f533cf918b7d56f6b839a178d51c37402792fc0943c0e075167313f351c9575"
+},
+{
+"key": "00000155426-48a21d7a1e64",
+"merchant_id": "00000155426",
+"mpn": "4M0949101A",
+"product_url": "https://avtomoda.com.ua/ukazatel-povorota-audi-q5-16-25-eur-usa-levyi-v-zerkale/",
+"source_url": "https://avtomoda.com.ua/content/images/27/ukazatel-povorota-audi-q5-16-25-eur-usa-levyi-v-zerkale-79196810994759_+f87693d3d3.jpg",
+"approved_sha256": "3bc0205a7848f3caee169caea9c57e68419d1cbfcc901d39b08c14cbcaaa945f"
+},
+{
+"key": "00000157006-36408f89a015",
+"merchant_id": "00000157006",
+"mpn": "444-1412R-AE",
+"product_url": "https://avtomoda.com.ua/pokazchyk-povorotu-bmw-x3-f25-10-17-x5-e70-06-13-peredn.-pra.-z-lampamy-led-na-kryli-bil.-ry/",
+"source_url": "https://avtomoda.com.ua/content/images/34/pokazchyk-povorotu-bmw-x3-f25-10-17-x5-e70-06-13-peredn.-pra.-z-lampamy-led-na-kryli-bil.-ry-51637624947003_+c0e8702a40.jpg",
+"approved_sha256": "f05a7ab012a926548b45d244797d9f5baddc7e3ab5b27a7d24af3a6ebf6c6cdb"
+},
+{
+"key": "00000157008-6a0aface3342",
+"merchant_id": "00000157008",
+"mpn": "216-1547R-AE",
+"product_url": "https://avtomoda.com.ua/pokazchyk-povorotu-mazda-626-00-02-gf-gw-peredn.-pra.-z-lampamy-z-patronom/",
+"source_url": "https://avtomoda.com.ua/content/images/36/pokazchyk-povorotu-mazda-626-00-02-gf-gw-peredn.-pra.-z-lampamy-z-patronom-78234057578596_+68c3c356af.jpg",
+"approved_sha256": "eb9a9f6dac23fb19a94b3fedededf14b722850c3feab35b818288ab87224b920"
+},
+{
+"key": "00000160814-1f839c3be4b5",
+"merchant_id": "00000160814",
+"mpn": "52536-30220",
+"product_url": "https://avtomoda.com.ua/kreplenye-bampera-lexus-gs-11-18-peredn.-levoe/",
+"source_url": "https://avtomoda.com.ua/content/images/32/kreplenye-bampera-lexus-gs-11-18-peredn.-levoe-62580115158400_+90d0879f2d.jpg",
+"approved_sha256": "115c5c174761f83a6bdf8c8b890bacc60b902c741cc0f98bf259ff033ccd9a4b"
+}
+]
