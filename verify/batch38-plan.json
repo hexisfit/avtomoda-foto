@@ -1,0 +1,101 @@
+[
+{
+"merchant_id": "00000054591",
+"mpn": "8T8061160",
+"product_url": "https://avtomoda.com.ua/kovriki-v-bagazhnik/61743/",
+"source_url": "https://avtomoda.com.ua/content/images/44/42709811045497_+4e6affa51f.jpeg",
+"approved_sha256": "5185c4b4787f973d9748a26611a4791043166befcd0da0710dd5448d767647a8",
+"photo_type": "додаткове 1",
+"key": "00000054591-394eac97bfe2"
+},
+{
+"merchant_id": "00000059938",
+"mpn": "A2928140000",
+"product_url": "https://avtomoda.com.ua/kovriki-v-bagazhnik/62254/",
+"source_url": "https://avtomoda.com.ua/content/images/5/60959381958590_+e727b6bbd4.jpeg",
+"approved_sha256": "3ed5de2b7a0c0e5013f3732998bac573d58c0e354dc8357ca7a780de7a5bfb16",
+"photo_type": "додаткове 4",
+"key": "00000059938-702f50707038"
+},
+{
+"merchant_id": "00000059940",
+"mpn": "7P0061160",
+"product_url": "https://avtomoda.com.ua/kovriki-v-bagazhnik/62256/",
+"source_url": "https://avtomoda.com.ua/content/images/7/90469429495151_+4ba2d1e791.jpeg",
+"approved_sha256": "88349758e8818200c16a96474fee4eaa60eab18918759c8bd51a83c9e3b38fea",
+"photo_type": "додаткове 4",
+"key": "00000059940-a36b96aee3b5"
+},
+{
+"merchant_id": "00000068783",
+"mpn": "51472365435",
+"product_url": "https://avtomoda.com.ua/kovriki-v-bagazhnik/61692/",
+"source_url": "https://avtomoda.com.ua/content/images/43/83132161808407_+a38678bbcc.jpeg",
+"approved_sha256": "40e7fbfe135fbcde7f85c095f4ad54815bcfbff9fce9beb290d708a39744f83a",
+"photo_type": "додаткове 1",
+"key": "00000068783-8f1146a7d4d4"
+},
+{
+"merchant_id": "00000105333",
+"mpn": "43883",
+"product_url": "https://avtomoda.com.ua/kovriki-v-bagazhnik/65222/",
+"source_url": "https://avtomoda.com.ua/content/images/23/17819473803418_+f40caf778b.jpeg",
+"approved_sha256": "1bb01e2f056bd423cac66c0ffb60fa97536951a1fc26b81f7b3f4b771ddc973e",
+"photo_type": "додаткове 1",
+"key": "00000105333-c465683ecf1d"
+},
+{
+"merchant_id": "00000105343",
+"mpn": "43525SK",
+"product_url": "https://avtomoda.com.ua/kovriki-v-bagazhnik/65231/",
+"source_url": "https://avtomoda.com.ua/content/images/32/38986477089684_+7551250b04.jpeg",
+"approved_sha256": "061c92ff47ffa00c5fe82005a8604873287dbcc74fcd3cd01c0704c76ed2ac4e",
+"photo_type": "додаткове 1",
+"key": "00000105343-34edf467827b"
+},
+{
+"merchant_id": "00000105346",
+"mpn": "43892SK",
+"product_url": "https://avtomoda.com.ua/kovriki-v-bagazhnik/65164/",
+"source_url": "https://avtomoda.com.ua/content/images/15/15189699719473_+c69ffcf334.jpeg",
+"approved_sha256": "061c92ff47ffa00c5fe82005a8604873287dbcc74fcd3cd01c0704c76ed2ac4e",
+"photo_type": "додаткове 2",
+"key": "00000105346-343dd007c107"
+},
+{
+"merchant_id": "00000161779",
+"mpn": "12003 Avto-Gumm",
+"product_url": "https://avtomoda.com.ua/k-s-audi-q4-e-tron-2021/",
+"source_url": "https://avtomoda.com.ua/content/images/12/k-s-audi-q4-e-tron-2021-95526328235310_+fb4ad4c766.jpg",
+"approved_sha256": "1d05edeb3d2f535c91857041f3011c172b79a8a122f82b479fc351d01bca153d",
+"photo_type": "додаткове 1",
+"key": "00000161779-0aeadbb667af"
+},
+{
+"merchant_id": "00000161779",
+"mpn": "12003 Avto-Gumm",
+"product_url": "https://avtomoda.com.ua/k-s-audi-q4-e-tron-2021/",
+"source_url": "https://avtomoda.com.ua/content/images/12/k-s-audi-q4-e-tron-2021-43792348332399_+b42f3602a0.jpg",
+"approved_sha256": "3d5123603c1cb13ea758f66da01d592c5d42b3df9a68719d954acbdd0139463b",
+"photo_type": "додаткове 2",
+"key": "00000161779-8867d04e9714"
+},
+{
+"merchant_id": "00000161901",
+"mpn": "12149 Avto-Gumm",
+"product_url": "https://avtomoda.com.ua/k-s-tesla-model-s-2021/",
+"source_url": "https://avtomoda.com.ua/content/images/34/k-s-tesla-model-s-2021-88614155596029_+326d84adf8.jpg",
+"approved_sha256": "4cd0c7764457fa398712b88439631b88ea946fd6ab2c51cddc67dc00c8c95673",
+"photo_type": "додаткове 2",
+"key": "00000161901-54c3ef1e0f2a"
+},
+{
+"merchant_id": "00000161901",
+"mpn": "12149 Avto-Gumm",
+"product_url": "https://avtomoda.com.ua/k-s-tesla-model-s-2021/",
+"source_url": "https://avtomoda.com.ua/content/images/34/k-s-tesla-model-s-2021-69041414593332_+fe6448c2fc.jpg",
+"approved_sha256": "196b3f35eb7b5bde48d9e5a1f65ec5974c947141b497e5c3791b40d5d82c471f",
+"photo_type": "додаткове 1",
+"key": "00000161901-d96181067320"
+}
+]
