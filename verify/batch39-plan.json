@@ -1,0 +1,533 @@
+[
+{
+"merchant_id": "00000105365",
+"mpn": "411259",
+"product_url": "https://avtomoda.com.ua/kovriki-v-bagazhnik/65196/",
+"source_url": "https://avtomoda.com.ua/content/images/47/27855814162301_+e8c811d42b.jpeg",
+"approved_sha256": "65b1e99fecde34e4331826041bd644e9dacda048ec06ef024569d29ce48d70c1",
+"photo_type": "додаткове 1",
+"key": "00000105365-7b84aa873310"
+},
+{
+"merchant_id": "00000105380",
+"mpn": "401266",
+"product_url": "https://avtomoda.com.ua/kovriki-v-bagazhnik/65214/",
+"source_url": "https://avtomoda.com.ua/content/images/15/14419707475134_+1b6925208a.jpeg",
+"approved_sha256": "bbb56533ba45206e9d386041871718c4ad1ac7a9a76df9eaaf9d62b3fc2f06da",
+"photo_type": "додаткове 1",
+"key": "00000105380-48e76b50394f"
+},
+{
+"merchant_id": "00000109211",
+"mpn": "51472458570",
+"product_url": "https://avtomoda.com.ua/k-b-bmw-x6-g06-2019-chernyy/",
+"source_url": "https://avtomoda.com.ua/content/images/13/59084662130418_+4a4e7dc431.jpeg",
+"approved_sha256": "396df05436b986565481efaf33cd4bed7f32162f26b2fa55c5ffb6d0f040e699",
+"photo_type": "додаткове 1",
+"key": "00000109211-7e695e85f1b4"
+},
+{
+"merchant_id": "00000112012",
+"mpn": "4KE061180",
+"product_url": "https://avtomoda.com.ua/k-b-audi-e-tron-2019/",
+"source_url": "https://avtomoda.com.ua/content/images/44/94202306544718_+2c39173f37.jpeg",
+"approved_sha256": "530022e951a863d390ed43dd9428fc130785a9085a794c5766676dcd81a7a1e1",
+"photo_type": "додаткове 1",
+"key": "00000112012-c996688a2935"
+},
+{
+"merchant_id": "00000116339",
+"mpn": "6009041",
+"product_url": "https://avtomoda.com.ua/k-b-hyundai-tucson-jm-2004-2012-z-bortom-tep/",
+"source_url": "https://avtomoda.com.ua/content/images/21/65413003647425_+c20734201f.jpg",
+"approved_sha256": "305b25dbb5a86493693397ff916084bfa3d7e88783d72768a663be10e53d520d",
+"photo_type": "додаткове 2",
+"key": "00000116339-34bf477e6c9e"
+},
+{
+"merchant_id": "00000116357",
+"mpn": "6018031",
+"product_url": "https://avtomoda.com.ua/k-b-renault-megane-iv-2015-sedan-z-bortom-tep/",
+"source_url": "https://avtomoda.com.ua/content/images/39/83294858128267_+490d44a826.jpg",
+"approved_sha256": "305b25dbb5a86493693397ff916084bfa3d7e88783d72768a663be10e53d520d",
+"photo_type": "додаткове 1",
+"key": "00000116357-05a619482b09"
+},
+{
+"merchant_id": "00000121465",
+"mpn": "6062061",
+"product_url": "https://avtomoda.com.ua/k-b-mg-4-ev-2022-verkhnia-polka-z-bortom-tep/",
+"source_url": "https://avtomoda.com.ua/content/images/49/17911133852821_+321c857a20.jpg",
+"approved_sha256": "305b25dbb5a86493693397ff916084bfa3d7e88783d72768a663be10e53d520d",
+"photo_type": "додаткове 1",
+"key": "00000121465-0261276e9c77"
+},
+{
+"merchant_id": "00000122079",
+"mpn": "40472",
+"product_url": "https://avtomoda.com.ua/k-b-buick-regal-2011-2017-chornyi/",
+"source_url": "https://avtomoda.com.ua/content/images/4/79007041405648_+7e30cd1bfb.jpeg",
+"approved_sha256": "e2e35119b7fb4d057f7daf2fc8fd5502f9f783c7b6d933230f07b61daf6ad1e0",
+"photo_type": "додаткове 1",
+"key": "00000122079-b097ab7cf332"
+},
+{
+"merchant_id": "00000129399",
+"mpn": "6010081",
+"product_url": "https://avtomoda.com.ua/k-b-kia-cerato-2008-2012-sdn-z-bortom-tep/",
+"source_url": "https://avtomoda.com.ua/content/images/32/90330913684052_+bab26e7807.jpg",
+"approved_sha256": "305b25dbb5a86493693397ff916084bfa3d7e88783d72768a663be10e53d520d",
+"photo_type": "додаткове 2",
+"key": "00000129399-5e0e1292aa34"
+},
+{
+"merchant_id": "00000129448",
+"mpn": "6016131",
+"product_url": "https://avtomoda.com.ua/k-b-peugeot-301-2012-citroen-c-elysse-2012-z-bortom-tep/",
+"source_url": "https://avtomoda.com.ua/content/images/31/43245483012111_+11877ee747.jpg",
+"approved_sha256": "305b25dbb5a86493693397ff916084bfa3d7e88783d72768a663be10e53d520d",
+"photo_type": "додаткове 2",
+"key": "00000129448-2c98432e048f"
+},
+{
+"merchant_id": "00000129451",
+"mpn": "6018151",
+"product_url": "https://avtomoda.com.ua/k-b-renault-logan-ii-2012-dacia-logan-ii-2012-sdn-z-bortom-tep/",
+"source_url": "https://avtomoda.com.ua/content/images/34/40374781996560_+1305d99022.jpg",
+"approved_sha256": "305b25dbb5a86493693397ff916084bfa3d7e88783d72768a663be10e53d520d",
+"photo_type": "додаткове 1",
+"key": "00000129451-a8984be0080b"
+},
+{
+"merchant_id": "00000135957",
+"mpn": "6018311",
+"product_url": "https://avtomoda.com.ua/k-b-renault-lodgy-2012-2020-universal-5-mest-z-bortom-tep/",
+"source_url": "https://avtomoda.com.ua/content/images/41/75925685193725_+1b8d4bfa54.jpg",
+"approved_sha256": "305b25dbb5a86493693397ff916084bfa3d7e88783d72768a663be10e53d520d",
+"photo_type": "додаткове 1",
+"key": "00000135957-ca77112201c9"
+},
+{
+"merchant_id": "00000135958",
+"mpn": "6018331",
+"product_url": "https://avtomoda.com.ua/k-b-renault-logan-i-2004-2012-sedan-z-bortom-tep/",
+"source_url": "https://avtomoda.com.ua/content/images/42/34470219981952_+c38625ba7f.jpg",
+"approved_sha256": "305b25dbb5a86493693397ff916084bfa3d7e88783d72768a663be10e53d520d",
+"photo_type": "додаткове 1",
+"key": "00000135958-15dd84109bd7"
+},
+{
+"merchant_id": "00000137024",
+"mpn": "GR 1081",
+"product_url": "https://avtomoda.com.ua/k-b-alfa-romeo-stelvio-2017/",
+"source_url": "https://avtomoda.com.ua/content/images/8/67550088364263_+f88969f62c.jpg",
+"approved_sha256": "7f20a790eb9e19f6a40f320b64f818047450225ecde46034ea3509dc89b64531",
+"photo_type": "додаткове 1",
+"key": "00000137024-7beb2f2c2401"
+},
+{
+"merchant_id": "00000137025",
+"mpn": "GR 1107",
+"product_url": "https://avtomoda.com.ua/k-b-audi-a1-s1-2010-2018/",
+"source_url": "https://avtomoda.com.ua/content/images/9/41828936418838_+d381765b18.jpg",
+"approved_sha256": "8f5b6340d4e35135a63c2ae87fded16e314b1520cd221ff411f335d7840c4745",
+"photo_type": "додаткове 1",
+"key": "00000137025-e50a03fd6e3b"
+},
+{
+"merchant_id": "00000137026",
+"mpn": "GR 1127",
+"product_url": "https://avtomoda.com.ua/k-b-audi-a3-khetchbek-2020-s-dvukhurovnevym-polom-verkhnyi-uroven/",
+"source_url": "https://avtomoda.com.ua/content/images/10/88809627148884_+6a4e1c2f1f.jpg",
+"approved_sha256": "b572f73d12c883f4099aa493ecc13d844b433b57060e7d6948c4b986a6a9e40e",
+"photo_type": "додаткове 1",
+"key": "00000137026-e820b10a979e"
+},
+{
+"merchant_id": "00000137027",
+"mpn": "GR 1108",
+"product_url": "https://avtomoda.com.ua/k-b-audi-a3-s3-rs3-5-dv-2012-2020-s-dvukhurovnevym-polom-verkhnyi-uroven-s-zapaskoi/",
+"source_url": "https://avtomoda.com.ua/content/images/11/33851802934379_+aee1d184a2.jpg",
+"approved_sha256": "61030276f1688d69d519b6700ca22a773d634347aa17cb1e7fa81e1a63783d15",
+"photo_type": "додаткове 1",
+"key": "00000137027-5384787a0c77"
+},
+{
+"merchant_id": "00000137037",
+"mpn": "GR 1125",
+"product_url": "https://avtomoda.com.ua/k-b-audi-q2-sq2-2016-s-dvukhurovnevym-polom-verkhnee-polozhenye/",
+"source_url": "https://avtomoda.com.ua/content/images/21/62690268583640_+4acf645111.jpg",
+"approved_sha256": "c7188e21517ff20eb2804dbf2193c59767c9880e59b7d56a1d6c4e11f2b4be13",
+"photo_type": "додаткове 1",
+"key": "00000137037-625e1e8d34de"
+},
+{
+"merchant_id": "00000137038",
+"mpn": "GR 1118",
+"product_url": "https://avtomoda.com.ua/k-b-audi-q3-rs-q3-2011-2018-bez-setky-v-levoi-nyshe-verkhnyi/",
+"source_url": "https://avtomoda.com.ua/content/images/22/16625514460420_+ea8b26d42d.jpg",
+"approved_sha256": "680f6ad4614eb70ba84cd5d91742b3b51f4380f7249236ffad805561e9b809db",
+"photo_type": "додаткове 1",
+"key": "00000137038-c89a68efb28a"
+},
+{
+"merchant_id": "00000137040",
+"mpn": "GR 1122",
+"product_url": "https://avtomoda.com.ua/k-b-audi-q3-rs-q3-2019-s-dvukhurovnevym-polom-verkhnyi-uroven/",
+"source_url": "https://avtomoda.com.ua/content/images/24/89564166349241_+499d8bd7c3.jpg",
+"approved_sha256": "60d777e1ef148bb00ca78b085dfd34dbf117c1179221458d207bf95ca4f166db",
+"photo_type": "додаткове 1",
+"key": "00000137040-ba6cfd672f99"
+},
+{
+"merchant_id": "00000137041",
+"mpn": "GR 1123",
+"product_url": "https://avtomoda.com.ua/k-b-audi-q3-rs-q3-2019-s-dvukhurovnevym-polom-nyzhnyi-uroven/",
+"source_url": "https://avtomoda.com.ua/content/images/25/22123747895663_+7735b1f997.jpg",
+"approved_sha256": "5c529f3175476fbaeb8772044b274382c4db99d0df7d0f2e2e67c45dd7408e41",
+"photo_type": "додаткове 1",
+"key": "00000137041-92c2d3b0aa64"
+},
+{
+"merchant_id": "00000137043",
+"mpn": "GR 1206",
+"product_url": "https://avtomoda.com.ua/k-b-bmw-2-series-f45-active-tourer-2014-2022/",
+"source_url": "https://avtomoda.com.ua/content/images/27/99222855247516_+3561442c49.jpg",
+"approved_sha256": "8bc229e08fd35dab49a627a8e0749f89f87be2aaf3dd7628d34aea55e5791cca",
+"photo_type": "додаткове 1",
+"key": "00000137043-85cf56d8b5bf"
+},
+{
+"merchant_id": "00000137044",
+"mpn": "GR 1207",
+"product_url": "https://avtomoda.com.ua/k-b-bmw-2-series-f46-gran-tourer-2015/",
+"source_url": "https://avtomoda.com.ua/content/images/28/25549241873155_+92e7ceb149.jpg",
+"approved_sha256": "9dbdf40381ef282869f5e59e38a0a91e3484f6249ca4e8abc1aed357f9dabf3f",
+"photo_type": "додаткове 1",
+"key": "00000137044-8942a0aa47d4"
+},
+{
+"merchant_id": "00000137045",
+"mpn": "GR 1225",
+"product_url": "https://avtomoda.com.ua/k-b-bmw-2-series-u06-active-tourer-2021-2-riad-dvyhaetsia/",
+"source_url": "https://avtomoda.com.ua/content/images/29/55694076965778_+79714a32da.jpg",
+"approved_sha256": "c829847550010b9adc59b6b61b1fb4d251acd741f4673031dbaa3630177438e4",
+"photo_type": "додаткове 1",
+"key": "00000137045-7b8c2faa77ec"
+},
+{
+"merchant_id": "00000137051",
+"mpn": "GR 1216",
+"product_url": "https://avtomoda.com.ua/k-b-bmw-5-series-f11-unyversal-2010-2017/",
+"source_url": "https://avtomoda.com.ua/content/images/35/19598071296983_+78a327ed3e.jpg",
+"approved_sha256": "b6f68ae9d5fe186e8562f7a044f5f80ba0477953d265ea5ed045b76366ed3924",
+"photo_type": "додаткове 1",
+"key": "00000137051-883b43531793"
+},
+{
+"merchant_id": "00000137056",
+"mpn": "GR 1752",
+"product_url": "https://avtomoda.com.ua/k-b-citroen-berlingo-peugeot-partner-2008-2018/",
+"source_url": "https://avtomoda.com.ua/content/images/40/18496186419856_+92cd11cb11.jpg",
+"approved_sha256": "181df953c8e59ad0abe4ae7ed30c6b2450214aa9c53db1af094cf4d5fe771c7e",
+"photo_type": "додаткове 1",
+"key": "00000137056-6c513915b0ee"
+},
+{
+"merchant_id": "00000137058",
+"mpn": "GR 1755",
+"product_url": "https://avtomoda.com.ua/k-b-citroen-berlingo-peugeot-rifter-opel-combo-2018-korotkyi/",
+"source_url": "https://avtomoda.com.ua/content/images/42/40800872406824_+40969fda5a.jpg",
+"approved_sha256": "748b4cdec13958e846e954cdd032f20abec3252d0dda8ed516ae6433705bcbb0",
+"photo_type": "додаткове 1",
+"key": "00000137058-79cc31269f63"
+},
+{
+"merchant_id": "00000137059",
+"mpn": "GR 1754",
+"product_url": "https://avtomoda.com.ua/k-b-citroen-c3-aircross-2017-verkhnyi/",
+"source_url": "https://avtomoda.com.ua/content/images/43/66085665875184_+3ec8e963c7.jpg",
+"approved_sha256": "8cf019d871dd72cf1f25053f98e1d263ba3f7f8605ae022d5608b85a3a0e4ada",
+"photo_type": "додаткове 1",
+"key": "00000137059-779cedff09c0"
+},
+{
+"merchant_id": "00000137062",
+"mpn": "GR 1751",
+"product_url": "https://avtomoda.com.ua/k-b-citroen-c4-picasso-c4-spacetourer-2013-2022-nyzhnyi/",
+"source_url": "https://avtomoda.com.ua/content/images/46/24961600468005_+3fc2979479.jpg",
+"approved_sha256": "75e2b9aabfbba273f2bec3dc16f0f8d7d1155a201b242d4b31a8db403ff57bc2",
+"photo_type": "додаткове 1",
+"key": "00000137062-5548ee41f834"
+},
+{
+"merchant_id": "00000137063",
+"mpn": "GR 1879",
+"product_url": "https://avtomoda.com.ua/k-b-dacia-jogger-5-mest-2021/",
+"source_url": "https://avtomoda.com.ua/content/images/47/44341363177916_+4a75e4c4cb.jpg",
+"approved_sha256": "114e23209d80bf75751dbb76ecefecd40bb7d9e8e2dcbe09bef5e4ca020ecb57",
+"photo_type": "додаткове 1",
+"key": "00000137063-cf97755f7c01"
+},
+{
+"merchant_id": "00000137064",
+"mpn": "GR 1480",
+"product_url": "https://avtomoda.com.ua/k-b-ds-4-2021/",
+"source_url": "https://avtomoda.com.ua/content/images/48/75525969254508_+55257b5a44.jpg",
+"approved_sha256": "5bebf372936167614c51ad72b53d6c943e1a0963fbf91a4e53226b4746601f80",
+"photo_type": "додаткове 1",
+"key": "00000137064-aed1a1bddfe6"
+},
+{
+"merchant_id": "00000137065",
+"mpn": "GR 1625",
+"product_url": "https://avtomoda.com.ua/k-b-fiat-tipo-2016-unyversal-s-dvukhurovnevym-polom-verkhnyi-uroven/",
+"source_url": "https://avtomoda.com.ua/content/images/49/28428226545204_+db4832eb14.jpg",
+"approved_sha256": "b291a564f275b016f663c8a123b968aec06ca47b46e6723d9adaf7c5c98cd11b",
+"photo_type": "додаткове 1",
+"key": "00000137065-ba12ec6d5e39"
+},
+{
+"merchant_id": "00000137066",
+"mpn": "GR 1626",
+"product_url": "https://avtomoda.com.ua/k-b-fiat-tipo-2016-khetchbek/",
+"source_url": "https://avtomoda.com.ua/content/images/50/46299708693587_+9f7299e965.jpg",
+"approved_sha256": "edbf55827d62b31100aa6b85d5749580d2f475cbe697c43b2053630a5871ce08",
+"photo_type": "додаткове 1",
+"key": "00000137066-f8e760ced729"
+},
+{
+"merchant_id": "00000137067",
+"mpn": "GR 1305",
+"product_url": "https://avtomoda.com.ua/k-b-ford-b-max-2012-2017/",
+"source_url": "https://avtomoda.com.ua/content/images/1/44774117070466_+60e5bf11eb.jpg",
+"approved_sha256": "16e0f94b9e4deca49952fad796663dabd6a93a74a6f6f945f7c2e4512e4cb8c5",
+"photo_type": "додаткове 1",
+"key": "00000137067-2b9088f5e15e"
+},
+{
+"merchant_id": "00000137069",
+"mpn": "GR 1310",
+"product_url": "https://avtomoda.com.ua/k-b-ford-fiesta-2008-2017-5-dv-nyzhnyi/",
+"source_url": "https://avtomoda.com.ua/content/images/3/71660054894178_+f29fadec33.jpg",
+"approved_sha256": "0942fca6704e8f82199c00feca6d9ba1432e6506d14d02587f8a004fa2a74062",
+"photo_type": "додаткове 1",
+"key": "00000137069-cc3714879091"
+},
+{
+"merchant_id": "00000137070",
+"mpn": "GR 1309",
+"product_url": "https://avtomoda.com.ua/k-b-ford-fiesta-2017-5-dv-nyzhnyi/",
+"source_url": "https://avtomoda.com.ua/content/images/4/11629775517704_+f66e9ef919.jpg",
+"approved_sha256": "ec12ea024835af21484b6f662411d7ecea75b0b5d6f2f72c58d209ce2cb71b06",
+"photo_type": "додаткове 1",
+"key": "00000137070-10cf0c4b562a"
+},
+{
+"merchant_id": "00000137072",
+"mpn": "GR 1304",
+"product_url": "https://avtomoda.com.ua/k-b-ford-focus-2015-2018-unyversal/",
+"source_url": "https://avtomoda.com.ua/content/images/6/74148598850554_+be323038a8.jpg",
+"approved_sha256": "aba4190b07e550b92138017cf71fd78f66a7bda5e873231e84b2bec5e1d249e7",
+"photo_type": "додаткове 1",
+"key": "00000137072-79c8f9f8aaf0"
+},
+{
+"merchant_id": "00000137075",
+"mpn": "GR 1315",
+"product_url": "https://avtomoda.com.ua/k-b-ford-focus-khetchbek-2018-verkhnyi-s-zapaskoi/",
+"source_url": "https://avtomoda.com.ua/content/images/9/11813965234074_+37a47b011a.jpg",
+"approved_sha256": "1e0980b986c58a0721ca3e3d1ac1606e39068b0f032b031fe2da9b537d41d2b1",
+"photo_type": "додаткове 1",
+"key": "00000137075-629761fcf130"
+},
+{
+"merchant_id": "00000137076",
+"mpn": "GR 1316",
+"product_url": "https://avtomoda.com.ua/k-b-ford-focus-khetchbek-2018-nyzhnyi-s-dokatkoi/",
+"source_url": "https://avtomoda.com.ua/content/images/10/71292320642373_+c2bf3cba9d.jpg",
+"approved_sha256": "39586fc30072cf6eb073881f3657a5537277fce0c2b2c460b36ec0ca24f00544",
+"photo_type": "додаткове 1",
+"key": "00000137076-95dddf630780"
+},
+{
+"merchant_id": "00000137077",
+"mpn": "GR 1312",
+"product_url": "https://avtomoda.com.ua/k-b-ford-galaxy-5-mest-2015-2022/",
+"source_url": "https://avtomoda.com.ua/content/images/11/41328312840217_+be41047701.jpg",
+"approved_sha256": "3aa775ed55dd1b8ddb911d29c6f96b427c1177fffa72892957608c05255a3ea7",
+"photo_type": "додаткове 1",
+"key": "00000137077-3ade34a19f0d"
+},
+{
+"merchant_id": "00000137078",
+"mpn": "GR 1302",
+"product_url": "https://avtomoda.com.ua/k-b-ford-galaxy-7-mest-2015-2022/",
+"source_url": "https://avtomoda.com.ua/content/images/12/90852654822849_+8a497d07a6.jpg",
+"approved_sha256": "ce3264b5db1e65a4b2754df84a08367074f3c2b06d6e6600108c22aae8c9455b",
+"photo_type": "додаткове 1",
+"key": "00000137078-78f4276ceb4d"
+},
+{
+"merchant_id": "00000137080",
+"mpn": "GR 1311",
+"product_url": "https://avtomoda.com.ua/k-b-ford-kuga-2012-2020-s-dvukhurovnevym-polom-nyzhnyi-uroven/",
+"source_url": "https://avtomoda.com.ua/content/images/14/22890478214897_+b2fe189f06.jpg",
+"approved_sha256": "efd7f328d19e147e5d1e88cbafdfed7fab573cc598dabab2db06d666c15cda53",
+"photo_type": "додаткове 1",
+"key": "00000137080-b2fdc4c821da"
+},
+{
+"merchant_id": "00000137081",
+"mpn": "GR 1307",
+"product_url": "https://avtomoda.com.ua/k-b-ford-mondeo-unyversal-2015-2022-s-dokatkoi/",
+"source_url": "https://avtomoda.com.ua/content/images/15/14571890343614_+0270c610fa.jpg",
+"approved_sha256": "7db34dfa77447e943109a36d596b88d52968bad6ea42d46b6f29ff7f5ec24cc8",
+"photo_type": "додаткове 1",
+"key": "00000137081-92f0678b3515"
+},
+{
+"merchant_id": "00000137082",
+"mpn": "GR 1320",
+"product_url": "https://avtomoda.com.ua/k-b-ford-puma-2019-verkhnyi-yly-nyzhnyi-uroven/",
+"source_url": "https://avtomoda.com.ua/content/images/16/41370260720324_+768a98a730.jpg",
+"approved_sha256": "764079b517cb291aff1d1f24ec123516d2065d55429d97565b4a0a2b281fa42d",
+"photo_type": "додаткове 1",
+"key": "00000137082-c148e4541007"
+},
+{
+"merchant_id": "00000137083",
+"mpn": "GR 1317",
+"product_url": "https://avtomoda.com.ua/k-b-ford-tourneo-connect-l1-2012-2021-bahazhnyk-s-zashchytoi/",
+"source_url": "https://avtomoda.com.ua/content/images/17/31114509175574_+86ea9bb6ac.jpg",
+"approved_sha256": "8e1fcd83a7a227881045aea52daf20cf557d6fad355855c96b740ea20fb16353",
+"photo_type": "додаткове 1",
+"key": "00000137083-2ba0a51897de"
+},
+{
+"merchant_id": "00000137084",
+"mpn": "GR 1855",
+"product_url": "https://avtomoda.com.ua/k-b-honda-civic-unyversal-2014-2017/",
+"source_url": "https://avtomoda.com.ua/content/images/18/42601720159971_+6a15aca714.jpg",
+"approved_sha256": "32057c7705542b2b515ec33204e466d918a013f5d709e50fe851ecee50e63f79",
+"photo_type": "додаткове 1",
+"key": "00000137084-bc095f2ec664"
+},
+{
+"merchant_id": "00000137085",
+"mpn": "GR 1856",
+"product_url": "https://avtomoda.com.ua/k-b-honda-civic-2015-2021-khetchbek-nyzhnyi-s-zapaskoi/",
+"source_url": "https://avtomoda.com.ua/content/images/19/63740663759056_+556201a62b.jpg",
+"approved_sha256": "5d22242db09239621e46be7f1bef42d1a8350da820eae4d8311452a19e4dfdc0",
+"photo_type": "додаткове 1",
+"key": "00000137085-6d0968cded3e"
+},
+{
+"merchant_id": "00000137086",
+"mpn": "GR 1854",
+"product_url": "https://avtomoda.com.ua/k-b-honda-civic-2015-2021-khetchbek-bez-zapasky/",
+"source_url": "https://avtomoda.com.ua/content/images/20/76246017146083_+314e3d4d31.jpg",
+"approved_sha256": "b9d152a92b6bc4bfff62ed8608deffe28dfc913636d459722af122ee0a3e0828",
+"photo_type": "додаткове 1",
+"key": "00000137086-a80100bb1e62"
+},
+{
+"merchant_id": "00000137087",
+"mpn": "GR 1851",
+"product_url": "https://avtomoda.com.ua/k-b-honda-cr-v-2012-2016/",
+"source_url": "https://avtomoda.com.ua/content/images/21/62105833241647_+3dc88c67bb.jpg",
+"approved_sha256": "c81b43343dd819989792f2f484d1a26f7845798324ee8e115121aec5ec8c0161",
+"photo_type": "додаткове 1",
+"key": "00000137087-856828cab252"
+},
+{
+"merchant_id": "00000137088",
+"mpn": "GR 1852",
+"product_url": "https://avtomoda.com.ua/k-b-honda-cr-v-2016-s-dvukhurovnevym-polom-verkhnyi-uroven/",
+"source_url": "https://avtomoda.com.ua/content/images/22/44063625388352_+fbe9d51192.jpg",
+"approved_sha256": "e30115d5a9c95d2ab5844bff056803921f578b4b983788d8dda05f5fdf51af1c",
+"photo_type": "додаткове 1",
+"key": "00000137088-19dd47726852"
+},
+{
+"merchant_id": "00000137089",
+"mpn": "GR 1857",
+"product_url": "https://avtomoda.com.ua/k-b-honda-hr-v-polnyi-pryvod-2021-s-zapaskoi/",
+"source_url": "https://avtomoda.com.ua/content/images/23/95239060995134_+b5f6d32413.jpg",
+"approved_sha256": "c01f0609dfdf42aeb8045ae1dc2d6cdf683c6781ad5ac0ddf800a2a79c0bce3c",
+"photo_type": "додаткове 1",
+"key": "00000137089-bfa5e076bd7b"
+},
+{
+"merchant_id": "00000137090",
+"mpn": "GR 1853",
+"product_url": "https://avtomoda.com.ua/k-b-honda-hr-v-2013-2022-perednyi-pryvod-bez-zapasky/",
+"source_url": "https://avtomoda.com.ua/content/images/24/81170616148875_+aed76d90d8.jpg",
+"approved_sha256": "e203029ff7d91921e1d304b24ebb1f1cffc7769f4f1e5d114805e6085fa90732",
+"photo_type": "додаткове 1",
+"key": "00000137090-eb74c9887682"
+},
+{
+"merchant_id": "00000137091",
+"mpn": "GR 1360",
+"product_url": "https://avtomoda.com.ua/k-b-hyundai-bayon-2021-verkhnyi-uroven/",
+"source_url": "https://avtomoda.com.ua/content/images/25/45797457870556_+5319b7eb36.jpg",
+"approved_sha256": "57f78c489f50e1f5905ebc5f57882798734167161bff0e6af7c643c3aecf3785",
+"photo_type": "додаткове 1",
+"key": "00000137091-ec1494e1f629"
+},
+{
+"merchant_id": "00000137092",
+"mpn": "GR 1357",
+"product_url": "https://avtomoda.com.ua/k-b-hyundai-i20-2020-verkhnyi-uroven/",
+"source_url": "https://avtomoda.com.ua/content/images/26/71329099697847_+bd9f6bc822.jpg",
+"approved_sha256": "c560787d6425f1c58eba3ea59dbd6a22954f3d1b347e2d504212736f8d0ccd1d",
+"photo_type": "додаткове 1",
+"key": "00000137092-987c2f9863c2"
+},
+{
+"merchant_id": "00000137093",
+"mpn": "GR 1361",
+"product_url": "https://avtomoda.com.ua/k-b-hyundai-i20-2020-nyzhnyi/",
+"source_url": "https://avtomoda.com.ua/content/images/27/80241653209164_+d5207cdd9f.jpg",
+"approved_sha256": "b1beb638576b207448816d7d0b904cf577eab2bec84b1304f778534cf0780306",
+"photo_type": "додаткове 1",
+"key": "00000137093-572ef943941e"
+},
+{
+"merchant_id": "00000137094",
+"mpn": "GR 1354",
+"product_url": "https://avtomoda.com.ua/k-b-hyundai-i30-2017-unyversal/",
+"source_url": "https://avtomoda.com.ua/content/images/28/68370275909395_+cf120610f8.jpg",
+"approved_sha256": "31c2c2ab05cde82e9444f55ba8c1238cd48e53164cfa68102ba0f3226e210f05",
+"photo_type": "додаткове 1",
+"key": "00000137094-0bbdf940871f"
+},
+{
+"merchant_id": "00000137095",
+"mpn": "GR 1352",
+"product_url": "https://avtomoda.com.ua/k-b-hyundai-kona-2017-verkhnyi-uroven/",
+"source_url": "https://avtomoda.com.ua/content/images/29/68730865430187_+9be23eb6dc.jpg",
+"approved_sha256": "f53b506ca711e9c8c32103c41824f662a084eaf38a992c86b3b34adb46587d92",
+"photo_type": "додаткове 1",
+"key": "00000137095-6fb9d106f9d9"
+},
+{
+"merchant_id": "00000137096",
+"mpn": "GR 1355",
+"product_url": "https://avtomoda.com.ua/k-b-hyundai-santa-fe-2018-2020-5-mest/",
+"source_url": "https://avtomoda.com.ua/content/images/30/76082687410382_+33e6766c4c.jpg",
+"approved_sha256": "0572170360aded7bec5eb4056afeb3415aabb809e41e33e6d4743ee9cdcae0d3",
+"photo_type": "додаткове 1",
+"key": "00000137096-eb5209025e03"
+},
+{
+"merchant_id": "00000137097",
+"mpn": "GR 1358",
+"product_url": "https://avtomoda.com.ua/k-b-hyundai-tucson-2020-hybryd-verkhnyi-uroven/",
+"source_url": "https://avtomoda.com.ua/content/images/31/99776352592547_+4e6bc86a4a.jpg",
+"approved_sha256": "3f8da9a698485d7b8d678e5657fdb596e7562946335491782709d2070d1d3864",
+"photo_type": "додаткове 1",
+"key": "00000137097-7386791a0ef9"
+}
+]
